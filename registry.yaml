@@ -46,6 +46,8 @@ plugins:
   - name: Twilio Plugin
     homepage_url: https://github.com/bc-security/twilio-plugin
     source_url: https://github.com/bc-security/twilio-plugin
+  - name: Twilio Plugin
+    url: https://github.com/bc-security/twilio-plugin
     authors:
       - name: Vincent Rose
         handle: "@vinnybod"
@@ -60,6 +62,12 @@ plugins:
   - name: DeathStar Plugin
     homepage_url: https://github.com/BC-SECURITY/DeathStarPlugin
     source_url: https://github.com/BC-SECURITY/DeathStarPlugin
+    versions:
+      - name: 1.0.0
+        git_url: https://github.com/bc-security/twilio-plugin
+        ref: 6.0
+  - name: Nmap Plugin
+    url: https://github.com/bc-security/nmap-plugin
     authors:
       - name: Anthony Rose
         handle: '@Cx01N'
@@ -76,6 +84,12 @@ plugins:
   - name: Websockify Plugin
     homepage_url: https://github.com/BC-SECURITY/Websockify-Plugin
     source_url: https://github.com/BC-SECURITY/Websockify-Plugin
+    versions:
+      - name: 1.0.0
+        git_url: https://github.com/bc-security/nmap-plugin
+        ref: 6.0
+  - name: SMBGhost Plugin
+    url: https://github.com/bc-security/smbghost-plugin
     authors:
       - name: Anthony Rose
         handle: '@Cx01N'
@@ -87,3 +101,7 @@ plugins:
       - name: '1.0.0'
         git_url: https://github.com/BC-SECURITY/Websockify-Plugin
         ref: '6.0'
+    versions:
+      - name: 1.0.0
+        git_url: https://github.com/bc-security/smbghost-plugin
+        ref: 6.0
