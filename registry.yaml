@@ -63,9 +63,9 @@ plugins:
     homepage_url: https://github.com/BC-SECURITY/DeathStarPlugin
     source_url: https://github.com/BC-SECURITY/DeathStarPlugin
     versions:
-      - name: 1.0.0
+      - name: '1.0.0'
         git_url: https://github.com/bc-security/twilio-plugin
-        ref: 6.0
+        ref: '6.0'
   - name: Nmap Plugin
     url: https://github.com/bc-security/nmap-plugin
     authors:
@@ -85,9 +85,9 @@ plugins:
     homepage_url: https://github.com/BC-SECURITY/Websockify-Plugin
     source_url: https://github.com/BC-SECURITY/Websockify-Plugin
     versions:
-      - name: 1.0.0
+      - name: '1.0.0'
         git_url: https://github.com/bc-security/nmap-plugin
-        ref: 6.0
+        ref: '6.0'
   - name: SMBGhost Plugin
     url: https://github.com/bc-security/smbghost-plugin
     authors:
@@ -102,6 +102,6 @@ plugins:
         git_url: https://github.com/BC-SECURITY/Websockify-Plugin
         ref: '6.0'
     versions:
-      - name: 1.0.0
+      - name: '1.0.0'
         git_url: https://github.com/bc-security/smbghost-plugin
-        ref: 6.0
+        ref: '6.0'
