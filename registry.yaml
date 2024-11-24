@@ -84,6 +84,7 @@ plugins:
   - name: Websockify Plugin
     homepage_url: https://github.com/BC-SECURITY/Websockify-Plugin
     source_url: https://github.com/BC-SECURITY/Websockify-Plugin
+      Nmap-Plugin gives a way to interface directly from Empire to [Nmap](https://nmap.org/).
     versions:
       - name: '1.0.0'
         git_url: https://github.com/bc-security/nmap-plugin
@@ -101,6 +102,8 @@ plugins:
       - name: '1.0.0'
         git_url: https://github.com/BC-SECURITY/Websockify-Plugin
         ref: '6.0'
+      SMBGhost-Plugin is a python implementation of SMBGhost/CoronaBlue ([CVE-2020-0796](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-0796))
+      that uses a remote code execution vulnerability to exploit Microsoft Server Message Block 3.1.1 (SMBv3) protocol. 
     versions:
       - name: '1.0.0'
         git_url: https://github.com/bc-security/smbghost-plugin
