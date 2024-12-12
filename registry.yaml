@@ -13,7 +13,7 @@ plugins:
         git_url: https://github.com/BC-SECURITY/Report-Generation-Plugin
         ref: '6.0'
   - name: ChiselServer Plugin
-    homepage_url: https://github.com/BC-SECURITY/ChiselServer-Plugin
+    homepage_url:  https://github.com/BC-SECURITY/ChiselServer-Plugin
     source_url: https://github.com/BC-SECURITY/ChiselServer-Plugin/
     authors:
       - name: Kevin Clark
@@ -46,9 +46,6 @@ plugins:
   - name: Twilio Plugin
     homepage_url: https://github.com/bc-security/twilio-plugin
     source_url: https://github.com/bc-security/twilio-plugin
-  - name: Twilio Plugin
-    homepage_url: https://github.com/bc-security/twilio-plugin
-    source_url: https://github.com/bc-security/twilio-plugin
     authors:
       - name: Vincent Rose
         handle: "@vinnybod"
@@ -74,18 +71,7 @@ plugins:
       - name: Anthony Rose
         handle: '@Cx01N'
         link: 'https://twitter.com/Cx01N_'
-    description: |
-      Deathstar is an [Empire](https://github.com/BC-SECURITY/Empire) plugin that is an adaption of
-      [DeathStar](https://github.com/byt3bl33d3r/DeathStar) that automates gaining Domain and/or
-      Enterprise Admin rights in Active Directory environments using common offensive tactics,
-      techniques, and procedures (TTPs).
-    versions:
-      - name: '1.0.0'
-        git_url: https://github.com/BC-SECURITY/DeathStarPlugin
-        ref: '6.0'
-  - name: Websockify Plugin
-    homepage_url: https://github.com/BC-SECURITY/Websockify-Plugin
-    source_url: https://github.com/BC-SECURITY/Websockify-Plugin
+    description: |`
       Nmap-Plugin gives a way to interface directly from Empire to [Nmap](https://nmap.org/).
     versions:
       - name: '1.0.0'
