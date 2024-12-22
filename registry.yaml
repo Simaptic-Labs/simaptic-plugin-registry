@@ -97,3 +97,19 @@ plugins:
       - name: '1.0.0'
         git_url: https://github.com/bc-security/smbghost-plugin
         ref: '6.0'
+  - name: EternalBlue Plugin
+    homepage_url: https://github.com/BC-SECURITY/EternalBluePlugin
+    source_url: https://github.com/BC-SECURITY/EternalBluePlugin
+    authors:
+      - name: Anthony Rose
+        handle: '@Cx01N'
+        link: 'https://twitter.com/Cx01N_'
+    description: |
+      This module is a port of the Equation Group ETERNALBLUE exploit.
+      This exploit, like the original may not trigger 100% of the time,
+      and should be run continuously until triggered.
+      https://www.rapid7.com/blog/post/2022/09/16/metasploit-weekly-wrap-up-176/
+    versions:
+      - name: '1.0.0'
+        git_url: https://github.com/BC-SECURITY/EternalBluePlugin
+        ref: '6.0'
