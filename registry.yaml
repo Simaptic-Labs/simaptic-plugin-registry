@@ -10,7 +10,7 @@ plugins:
     description: Generate enhanced reports and markdown files for customized PDF reports
     versions:
       - name: '1.0.0'
-        git_url: https://github.com/BC-SECURITY/Report-Generation-Plugin
+        git_url: git@github.com:BC-SECURITY/Report-Generation-Plugin
         ref: '6.0'
   - name: ChiselServer Plugin
     homepage_url:  https://github.com/BC-SECURITY/ChiselServer-Plugin
@@ -26,7 +26,7 @@ plugins:
       Refer to [KevinJClark/invoke-sharpchisel](https://gitlab.com/KevinJClark/invoke-sharpchisel/) for more information.
     versions:
       - name: '1.0.0'
-        git_url: https://github.com/BC-SECURITY/ChiselServer-Plugin
+        git_url: git@github.com:BC-SECURITY/ChiselServer-Plugin
         ref: '6.0'
   - name: SocksProxyServer Plugin
     homepage_url: https://github.com/BC-SECURITY/SocksProxyServer-Plugin
@@ -41,7 +41,7 @@ plugins:
     description: Launches a Socks Proxy Server to run in the background of Empire.
     versions:
       - name: '1.0.0'
-        git_url: https://github.com/BC-SECURITY/SocksProxyServer-Plugin
+        git_url: git@github.com:BC-SECURITY/SocksProxyServer-Plugin
         ref: '6.0'
   - name: Twilio Plugin
     homepage_url: https://github.com/bc-security/twilio-plugin
@@ -55,14 +55,7 @@ plugins:
       It sends a text message every time an agent connects.
     versions:
       - name: '1.0.0'
-        git_url: https://github.com/BC-SECURITY/twilio-plugin
-        ref: '6.0'
-  - name: DeathStar Plugin
-    homepage_url: https://github.com/BC-SECURITY/DeathStarPlugin
-    source_url: https://github.com/BC-SECURITY/DeathStarPlugin
-    versions:
-      - name: '1.0.0'
-        git_url: https://github.com/bc-security/twilio-plugin
+        git_url: git@github.com:BC-SECURITY/twilio-plugin
         ref: '6.0'
   - name: Nmap Plugin
     homepage_url: https://github.com/bc-security/nmap-plugin
@@ -75,7 +68,7 @@ plugins:
       Nmap-Plugin gives a way to interface directly from Empire to [Nmap](https://nmap.org/).
     versions:
       - name: '1.0.0'
-        git_url: https://github.com/bc-security/nmap-plugin
+        git_url: git@github.com:BC-SECURITY/nmap-plugin
         ref: '6.0'
   - name: SMBGhost Plugin
     homepage_url: https://github.com/bc-security/smbghost-plugin
@@ -95,7 +88,7 @@ plugins:
       that uses a remote code execution vulnerability to exploit Microsoft Server Message Block 3.1.1 (SMBv3) protocol. 
     versions:
       - name: '1.0.0'
-        git_url: https://github.com/bc-security/smbghost-plugin
+        git_url: git@github.com:BC-SECURITY/smbghost-plugin
         ref: '6.0'
   - name: EternalBlue Plugin
     homepage_url: https://github.com/BC-SECURITY/EternalBluePlugin
@@ -111,7 +104,7 @@ plugins:
       https://www.rapid7.com/blog/post/2022/09/16/metasploit-weekly-wrap-up-176/
     versions:
       - name: '1.0.0'
-        git_url: https://github.com/BC-SECURITY/EternalBluePlugin
+        git_url: git@github.com:BC-SECURITY/EternalBluePlugin
         ref: '6.0'
   - name: Attack Plugin
     homepage_url: https://github.com/BC-SECURITY/Attack-Plugin
@@ -127,6 +120,6 @@ plugins:
       https://github.com/mitre/cti/blob/master/USAGE.md
     versions:
       - name: '1.0.0'
-        git_url: https://github.com/BC-SECURITY/Attack-Plugin
+        git_url: git@github.com:BC-SECURITY/Attack-Plugin
         ref: '6.0'
 
