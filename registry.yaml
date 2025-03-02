@@ -122,4 +122,19 @@ plugins:
       - name: '1.0.0'
         git_url: git@github.com:BC-SECURITY/Attack-Plugin
         ref: '6.0'
-
+  - name: DeathStar Plugin
+    homepage_url: https://github.com/BC-SECURITY/DeathStarPlugin
+    source_url: https://github.com/BC-SECURITY/DeathStarPlugin
+    authors:
+      - name: Anthony Rose
+        handle: '@Cx01N'
+        link: 'https://twitter.com/Cx01N_'
+    description: |
+      Deathstar is an [Empire](https://github.com/BC-SECURITY/Empire) plugin that is an adaption of
+      [DeathStar](https://github.com/byt3bl33d3r/DeathStar) that automates gaining Domain and/or
+      Enterprise Admin rights in Active Directory environments using common offensive tactics,
+      techniques, and procedures (TTPs).
+    versions:
+      - name: '1.0.0'
+        git_url:  https://github.com/BC-SECURITY/DeathStarPlugin/
+        ref: '6.0'
