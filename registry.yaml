@@ -13,7 +13,7 @@ plugins:
         git_url: git@github.com:BC-SECURITY/Report-Generation-Plugin
         ref: '6.0'
   - name: ChiselServer Plugin
-    homepage_url:  https://github.com/BC-SECURITY/ChiselServer-Plugin
+    homepage_url: https://github.com/BC-SECURITY/ChiselServer-Plugin
     source_url: https://github.com/BC-SECURITY/ChiselServer-Plugin/
     authors:
       - name: Kevin Clark
@@ -79,7 +79,7 @@ plugins:
         link: 'https://twitter.com/Cx01N_'
     description: |
       SMBGhost-Plugin is a python implementation of SMBGhost/CoronaBlue ([CVE-2020-0796](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-0796))
-      that uses a remote code execution vulnerability to exploit Microsoft Server Message Block 3.1.1 (SMBv3) protocol. 
+      that uses a remote code execution vulnerability to exploit Microsoft Server Message Block 3.1.1 (SMBv3) protocol.
     versions:
       - name: '1.0.0'
         git_url: git@github.com:BC-SECURITY/smbghost-plugin
@@ -130,7 +130,7 @@ plugins:
       techniques, and procedures (TTPs).
     versions:
       - name: '1.0.0'
-        git_url:  git@github.com:BC-SECURITY/DeathStarPlugin
+        git_url: git@github.com:BC-SECURITY/DeathStarPlugin
         ref: '6.0'
   - name: Websockify Plugin
     homepage_url: https://github.com/BC-SECURITY/Websockify-Plugin
@@ -144,5 +144,5 @@ plugins:
       server which can be used with [noVNC](https://github.com/novnc/noVNC)
     versions:
       - name: '1.0.0'
-        git_url:  git@github.com:BC-SECURITY/Websockify-Plugin
+        git_url: git@github.com:BC-SECURITY/Websockify-Plugin
         ref: '6.0'
