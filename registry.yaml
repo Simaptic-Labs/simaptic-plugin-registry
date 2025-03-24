@@ -54,7 +54,7 @@ plugins:
       The Twilio Plugin is meant to showcase the event-based features of Empire plugins.
       It sends a text message every time an agent connects.
     versions:
-      - name: '2.0.0'
+      - name: '1.0.0'
         git_url: git@github.com:BC-SECURITY/twilio-plugin
         ref: 'bb2438a892ea5de997b8babf36c3d5b91fa7a55c'
   - name: Nmap Plugin
