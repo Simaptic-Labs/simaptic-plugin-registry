@@ -9,9 +9,9 @@ plugins:
         link: https://twitter.com/Cx01N_
     description: Generate enhanced reports and markdown files for customized PDF reports
     versions:
-      - name: '1.0.0'
+      - name: '2.0.0'
         git_url: git@github.com:BC-SECURITY/Report-Generation-Plugin
-        ref: '6.0'
+        ref: '381475a5b6bfba18ade108f075878f72ed565fc2'
   - name: ChiselServer Plugin
     homepage_url: https://github.com/BC-SECURITY/ChiselServer-Plugin
     source_url: https://github.com/BC-SECURITY/ChiselServer-Plugin/
@@ -54,9 +54,9 @@ plugins:
       The Twilio Plugin is meant to showcase the event-based features of Empire plugins.
       It sends a text message every time an agent connects.
     versions:
-      - name: '1.0.0'
+      - name: '2.0.0'
         git_url: git@github.com:BC-SECURITY/twilio-plugin
-        ref: '6.0'
+        ref: 'bb2438a892ea5de997b8babf36c3d5b91fa7a55c'
   - name: Nmap Plugin
     homepage_url: https://github.com/bc-security/nmap-plugin
     source_url: https://github.com/bc-security/nmap-plugin
@@ -69,7 +69,7 @@ plugins:
     versions:
       - name: '1.0.0'
         git_url: git@github.com:BC-SECURITY/nmap-plugin
-        ref: '6.0'
+        ref: '5f26f9d2cbe2bd55ac681bdb86ab2d506010f09e'
   - name: SMBGhost Plugin
     homepage_url: https://github.com/bc-security/smbghost-plugin
     source_url: https://github.com/bc-security/smbghost-plugin
@@ -83,7 +83,7 @@ plugins:
     versions:
       - name: '1.0.0'
         git_url: git@github.com:BC-SECURITY/smbghost-plugin
-        ref: '6.0'
+        ref: '2c7845f01e3fb2b6323181c3a27fbac4f65072ef'
   - name: EternalBlue Plugin
     homepage_url: https://github.com/BC-SECURITY/EternalBluePlugin
     source_url: https://github.com/BC-SECURITY/EternalBluePlugin
@@ -99,7 +99,7 @@ plugins:
     versions:
       - name: '1.0.0'
         git_url: git@github.com:BC-SECURITY/EternalBluePlugin
-        ref: '6.0'
+        ref: '75d1828aa6c1fd5c7a10957358fcf3c091b9ebd1'
   - name: Attack Plugin
     homepage_url: https://github.com/BC-SECURITY/Attack-Plugin
     source_url: https://github.com/BC-SECURITY/Attack-Plugin
@@ -115,7 +115,7 @@ plugins:
     versions:
       - name: '1.0.0'
         git_url: git@github.com:BC-SECURITY/Attack-Plugin
-        ref: '6.0'
+        ref: '8b569a97643d513e7da203c2b6a7be986a81ae14'
   - name: DeathStar Plugin
     homepage_url: https://github.com/BC-SECURITY/DeathStarPlugin
     source_url: https://github.com/BC-SECURITY/DeathStarPlugin
@@ -131,7 +131,7 @@ plugins:
     versions:
       - name: '1.0.0'
         git_url: git@github.com:BC-SECURITY/DeathStarPlugin
-        ref: '6.0'
+        ref: '2e184154e3e97c3e785f862ed869dd06b3584db9'
   - name: Websockify Plugin
     homepage_url: https://github.com/BC-SECURITY/Websockify-Plugin
     source_url: https://github.com/BC-SECURITY/Websockify-Plugin
@@ -145,4 +145,4 @@ plugins:
     versions:
       - name: '1.0.0'
         git_url: git@github.com:BC-SECURITY/Websockify-Plugin
-        ref: '6.0'
+        ref: '43fc2288555352c328e03d320960a1fe3a260dcf'
