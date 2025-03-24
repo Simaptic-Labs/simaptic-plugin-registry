@@ -25,9 +25,9 @@ plugins:
       names chiselserver_linux and chiselserver_macos
       Refer to [KevinJClark/invoke-sharpchisel](https://gitlab.com/KevinJClark/invoke-sharpchisel/) for more information.
     versions:
-      - name: '1.0.0'
+      - name: '3.0.0'
         git_url: git@github.com:BC-SECURITY/ChiselServer-Plugin
-        ref: '6.0'
+        ref: 'daf26ab7704af0c3c3fe9d969a7e2d77c0d637ca'
   - name: SocksProxyServer Plugin
     homepage_url: https://github.com/BC-SECURITY/SocksProxyServer-Plugin
     source_url: https://github.com/BC-SECURITY/SocksProxyServer-Plugin
@@ -42,7 +42,7 @@ plugins:
     versions:
       - name: '1.0.0'
         git_url: git@github.com:BC-SECURITY/SocksProxyServer-Plugin
-        ref: '6.0'
+        ref: '3abbfeafe8d09734b09bfaa6b7b4ba446e87dc02'
   - name: Twilio Plugin
     homepage_url: https://github.com/bc-security/twilio-plugin
     source_url: https://github.com/bc-security/twilio-plugin
