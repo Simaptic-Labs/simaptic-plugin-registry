@@ -146,3 +146,17 @@ plugins:
       - name: '1.0.0'
         git_url: git@github.com:BC-SECURITY/Websockify-Plugin
         ref: '43fc2288555352c328e03d320960a1fe3a260dcf'
+  - name: Webhook Plugin
+    homepage_url: https://github.com/BC-SECURITY/webhook-plugin
+    source_url: https://github.com/BC-SECURITY/webhook-plugin
+    authors:
+      - name: Vincent Rose
+        handle: '@vinnybod'
+        link: https://github.com/vinnybod
+    description: |
+      Fires an HTTP POST webhook when a new agent checks in.
+      Configure the webhook_url setting to point at your endpoint.
+    versions:
+      - name: '1.0.0'
+        git_url: git@github.com:BC-SECURITY/webhook-plugin
+        ref: '405a1dd2826ae95397d7b8c91bb8dfee3e57cade'
