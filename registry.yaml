@@ -67,8 +67,8 @@ plugins:
     description: |
       Nmap-Plugin gives a way to interface directly from Empire to [Nmap](https://nmap.org/).
     versions:
-      - name: '1.0.0'
-        git_url: git@github.com:BC-SECURITY/nmap-plugin
+      - name: '2.0.0'
+        git_url: 'git@github.com:BC-SECURITY/nmap-plugin'
         ref: '5f26f9d2cbe2bd55ac681bdb86ab2d506010f09e'
   - name: SMBGhost Plugin
     homepage_url: https://github.com/bc-security/smbghost-plugin
@@ -81,9 +81,9 @@ plugins:
       SMBGhost-Plugin is a python implementation of SMBGhost/CoronaBlue ([CVE-2020-0796](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-0796))
       that uses a remote code execution vulnerability to exploit Microsoft Server Message Block 3.1.1 (SMBv3) protocol.
     versions:
-      - name: '1.0.0'
-        git_url: git@github.com:BC-SECURITY/smbghost-plugin
-        ref: '2c7845f01e3fb2b6323181c3a27fbac4f65072ef'
+      - name: '2.0.0'
+        git_url: 'git@github.com:BC-SECURITY/smbghost-plugin'
+        ref: '16523e5a51e3814b7e147aa550a4dd9cced3f228'
   - name: EternalBlue Plugin
     homepage_url: https://github.com/BC-SECURITY/EternalBluePlugin
     source_url: https://github.com/BC-SECURITY/EternalBluePlugin
@@ -97,9 +97,9 @@ plugins:
       and should be run continuously until triggered.
       https://www.rapid7.com/blog/post/2022/09/16/metasploit-weekly-wrap-up-176/
     versions:
-      - name: '1.0.0'
-        git_url: git@github.com:BC-SECURITY/EternalBluePlugin
-        ref: '75d1828aa6c1fd5c7a10957358fcf3c091b9ebd1'
+      - name: '2.0.0'
+        git_url: 'git@github.com:BC-SECURITY/EternalBluePlugin'
+        ref: 'f225ab2b6266f05da33a329335a3b4b5d97290a8'
   - name: Attack Plugin
     homepage_url: https://github.com/BC-SECURITY/Attack-Plugin
     source_url: https://github.com/BC-SECURITY/Attack-Plugin
@@ -113,8 +113,8 @@ plugins:
       https://github.com/mitre/cti
       https://github.com/mitre/cti/blob/master/USAGE.md
     versions:
-      - name: '1.0.0'
-        git_url: git@github.com:BC-SECURITY/Attack-Plugin
+      - name: '2.0.0'
+        git_url: 'git@github.com:BC-SECURITY/Attack-Plugin'
         ref: '8b569a97643d513e7da203c2b6a7be986a81ae14'
   - name: DeathStar Plugin
     homepage_url: https://github.com/BC-SECURITY/DeathStarPlugin
@@ -157,6 +157,6 @@ plugins:
       Fires an HTTP POST webhook when a new agent checks in.
       Configure the webhook_url setting to point at your endpoint.
     versions:
-      - name: '1.0.0'
-        git_url: git@github.com:BC-SECURITY/webhook-plugin
+      - name: '2.0.0'
+        git_url: 'git@github.com:BC-SECURITY/webhook-plugin'
         ref: '405a1dd2826ae95397d7b8c91bb8dfee3e57cade'
