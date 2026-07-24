@@ -67,8 +67,8 @@ plugins:
     description: |
       Nmap-Plugin gives a way to interface directly from Empire to [Nmap](https://nmap.org/).
     versions:
-      - name: '2.0.0'
-        git_url: 'git@github.com:BC-SECURITY/nmap-plugin'
+      - name: '1.0.0'
+        git_url: git@github.com:BC-SECURITY/nmap-plugin
         ref: '5f26f9d2cbe2bd55ac681bdb86ab2d506010f09e'
   - name: SMBGhost Plugin
     homepage_url: https://github.com/bc-security/smbghost-plugin
@@ -113,8 +113,8 @@ plugins:
       https://github.com/mitre/cti
       https://github.com/mitre/cti/blob/master/USAGE.md
     versions:
-      - name: '2.0.0'
-        git_url: 'git@github.com:BC-SECURITY/Attack-Plugin'
+      - name: '1.0.0'
+        git_url: git@github.com:BC-SECURITY/Attack-Plugin
         ref: '8b569a97643d513e7da203c2b6a7be986a81ae14'
   - name: DeathStar Plugin
     homepage_url: https://github.com/BC-SECURITY/DeathStarPlugin
@@ -157,6 +157,6 @@ plugins:
       Fires an HTTP POST webhook when a new agent checks in.
       Configure the webhook_url setting to point at your endpoint.
     versions:
-      - name: '2.0.0'
-        git_url: 'git@github.com:BC-SECURITY/webhook-plugin'
+      - name: '1.0.0'
+        git_url: git@github.com:BC-SECURITY/webhook-plugin
         ref: '405a1dd2826ae95397d7b8c91bb8dfee3e57cade'
