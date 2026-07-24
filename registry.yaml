@@ -83,7 +83,7 @@ plugins:
     versions:
       - name: '2.0.0'
         git_url: 'git@github.com:BC-SECURITY/smbghost-plugin'
-        ref: 'b724da7fd3c7684ca6edac5a9a54a0b1b7506e93'
+        ref: 'd30283a870f56f7c7f8fd54448c14250aa765f53'
   - name: EternalBlue Plugin
     homepage_url: https://github.com/BC-SECURITY/EternalBluePlugin
     source_url: https://github.com/BC-SECURITY/EternalBluePlugin
@@ -99,7 +99,7 @@ plugins:
     versions:
       - name: '2.0.0'
         git_url: 'git@github.com:BC-SECURITY/EternalBluePlugin'
-        ref: '13de61b36e64c22e283fe462992159055d012c66'
+        ref: '4a53ad11b92e6d174c35e01808312238ec374028'
   - name: Attack Plugin
     homepage_url: https://github.com/BC-SECURITY/Attack-Plugin
     source_url: https://github.com/BC-SECURITY/Attack-Plugin
