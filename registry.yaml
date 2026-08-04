@@ -176,5 +176,4 @@ plugins:
     versions:
       - name: '1.0.0'
         git_url: git@github.com:BC-SECURITY/Empire-MCP-Plugin
-        # TODO: replace with the v1.0.0 commit SHA once the release is cut.
-        ref: 'TODO'
+        ref: 'd50699bc5720ef1f1240faec6fa9f9ec689258b9'
