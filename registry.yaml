@@ -1,2 +1,285 @@
 schema_version: 2
-plugins: []
+plugins:
+- name: empire-default
+  description: 'The `empire-default` metapackage: exact pins of the script module
+    packs that ship in Empire''s default module bundle.'
+  authors:
+  - name: BC Security
+    handle: BC-SECURITY
+    link: https://github.com/BC-SECURITY
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/empire_default-1.0.0.tar.gz
+    sha256: 877a74c08f94f1aea9787d4db282be8829e512393fc1735f0306219489fa1a32
+    plugin_api: 1
+    dependencies:
+    - name: powershell-code-execution
+      version: ==1.0.0
+    - name: powershell-credentials
+      version: ==1.0.0
+    - name: powershell-exfiltration
+      version: ==1.0.0
+    - name: powershell-exploitation
+      version: ==1.0.0
+    - name: powershell-lateral-movement
+      version: ==1.0.0
+    - name: powershell-management
+      version: ==1.0.0
+    - name: powershell-persistence
+      version: ==1.0.0
+    - name: powershell-privesc
+      version: ==1.0.0
+    - name: powershell-situational-awareness
+      version: ==1.0.0
+    - name: powershell-trollsploit
+      version: ==1.0.0
+    - name: python-collection
+      version: ==1.0.0
+    - name: python-credentials
+      version: ==1.0.0
+    - name: python-lateral-movement
+      version: ==1.0.0
+    - name: python-management
+      version: ==1.0.0
+    - name: python-persistence
+      version: ==1.0.0
+    - name: python-privesc
+      version: ==1.0.0
+    - name: python-situational-awareness
+      version: ==1.0.0
+    - name: python-trollsploit
+      version: ==1.0.0
+- name: powershell-code-execution
+  description: PowerShell code execution modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/powershell_code_execution-1.0.0.tar.gz
+    sha256: 5aeecf95ee4789863e274605bbe6ad2403354c34361d4e13c2bd76b667da5fe7
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-credentials
+  description: PowerShell credential modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/powershell_credentials-1.0.0.tar.gz
+    sha256: 4ed45f02c6575c6daafbdf8c486256ada9746f2145f7c85cc041a98c03330cf8
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-exfiltration
+  description: PowerShell exfiltration and collection modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/powershell_exfiltration-1.0.0.tar.gz
+    sha256: f9c9f044d3e4a453501c3cca9f86e018e3d397131f7a9485d97da1432346bec1
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-exploitation
+  description: PowerShell exploitation modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/powershell_exploitation-1.0.0.tar.gz
+    sha256: f20fcc317b2a32861983308a2611fb70f2424ce0c47a1d0f91054073f25d0fa1
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-lateral-movement
+  description: PowerShell lateral movement modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/powershell_lateral_movement-1.0.0.tar.gz
+    sha256: 09b1176fce9beddb001a5a0f4064223105a196d03ff33bdd878ea56bc7eabf7e
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-management
+  description: PowerShell management modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/powershell_management-1.0.0.tar.gz
+    sha256: 3753b55f7d8a9ceda78f20bd86a14e1002adfb8e3baa3beee8137b9c68305d0c
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-persistence
+  description: PowerShell persistence modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/powershell_persistence-1.0.0.tar.gz
+    sha256: f1cb7e9f4bd014b25e2978b68d8afa48d1c15248fa2875c50efad9e6321ca4b9
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-privesc
+  description: PowerShell privilege escalation modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/powershell_privesc-1.0.0.tar.gz
+    sha256: c5028e5dc77f5576c4883ec42b26af40ddb25c7945ba842c327efa18c95a781d
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-situational-awareness
+  description: PowerShell situational awareness modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/powershell_situational_awareness-1.0.0.tar.gz
+    sha256: 970de6e145b85b092b25eb804b7d50863256825114d010e07ecbf273e198e229
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-trollsploit
+  description: PowerShell trollsploit modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/powershell_trollsploit-1.0.0.tar.gz
+    sha256: b116af2e1264257eeb9cf9fe07f61ddb6d0793b25faf3dada0f1dac54f8f07fa
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-collection
+  description: Python collection modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/python_collection-1.0.0.tar.gz
+    sha256: 3f9398ebd63a0bed06db72ba1f1aa21cd3378340c85e1dd7524b2495f177b8b0
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-credentials
+  description: Python credential modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/python_credentials-1.0.0.tar.gz
+    sha256: 9328dfcdf0959e6feee0b18408bbc88246b5ef48ad351c2cd94574da9597b5bc
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-lateral-movement
+  description: Python lateral movement and exploit modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/python_lateral_movement-1.0.0.tar.gz
+    sha256: ebbcdd094a0a8351808e53790856ff44e89327084ced3a9c74c9fb3ebd1546a4
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-management
+  description: Python management and code execution modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/python_management-1.0.0.tar.gz
+    sha256: 5613f81beb8565eafa8525c3978c6c8323ad984a661aee95e099176cc83fec65
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-persistence
+  description: Python persistence modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/python_persistence-1.0.0.tar.gz
+    sha256: 5a1add079b11160c33449496c365c86a396a6bbb8884f84eb85ea2b200c41004
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-privesc
+  description: Python privilege escalation modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/python_privesc-1.0.0.tar.gz
+    sha256: 1ba7312520c168daa8f947f60b07b47b045d692c2f6b29290edc4786ff1a024a
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-situational-awareness
+  description: Python situational awareness and discovery modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/python_situational_awareness-1.0.0.tar.gz
+    sha256: b3186299455db4566646bdecf140b9d3f5e1b650a982c448ed4cd7dabfee1f58
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-trollsploit
+  description: Python trollsploit modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: file:///home/dredg/orca/workspaces/empire-packs/rehearsal-assets/python_trollsploit-1.0.0.tar.gz
+    sha256: 6c925c2f537e62e0b5f3fb4290884c703b18889e04627cf132d1887a49a78ce0
+    plugin_api: 1
+    contents:
+    - modules
