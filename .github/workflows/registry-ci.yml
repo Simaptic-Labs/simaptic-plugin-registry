@@ -16,7 +16,7 @@ on:
 permissions:
   contents: read
 env:
-  EMPIRE_PACK_CI_SHA: '3b7d6ea273210224219b9538532a8bfe94296d20'
+  EMPIRE_PACK_CI_SHA: '9139ca9f1604076cb2d4e0bdd9f1e72dfd4531ed'
 jobs:
   registry:
     runs-on: ubuntu-latest
@@ -66,6 +66,6 @@ jobs:
           EMPIRE_PLUGIN_MARKETPLACE__GITHUB__TOKEN: >-
             ${{ steps.app-token.outputs.token }}
         run: >
-          poetry -C empire run python ci/registry-ci/check.py --base base/registry.yaml
+          poetry -P empire run python ci/registry-ci/check.py --base base/registry.yaml
           --head head/registry.yaml --empire empire
 
