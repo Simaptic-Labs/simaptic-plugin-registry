@@ -273,3 +273,28 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+- name: empire-default
+  description: 'The `empire-default` metapackage: a lean core of script module packs
+    that ship in Empire''s default module bundle.'
+  authors:
+  - name: BC Security
+    handle: BC-SECURITY
+    link: https://github.com/BC-SECURITY
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-default/releases/assets/757308878
+    sha256: e6697ec209f5d38e4d66e0fa7eee064bb9a87101fc7b7a54db5bc028bfcd0d54
+    plugin_api: 1
+    dependencies:
+    - name: powershell-situational-awareness
+      version: ==1.0.0
+    - name: powershell-credentials
+      version: ==1.0.0
+    - name: powershell-management
+      version: ==1.0.0
+    - name: python-situational-awareness
+      version: ==1.0.0
+    - name: python-credentials
+      version: ==1.0.0
+    - name: python-management
+      version: ==1.0.0
