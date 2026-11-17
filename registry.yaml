@@ -1,2 +1,15 @@
 schema_version: 2
-plugins: []
+plugins:
+- name: powershell-situational-awareness
+  description: PowerShell situational awareness modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-situational-awareness/releases/assets/757239942
+    sha256: 8e11be32db431715f4abe6a5e3f25d17fc6d61fdf4a054d06659a5ff42c878bc
+    plugin_api: 1
+    contents:
+    - modules
