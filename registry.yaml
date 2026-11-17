@@ -1,5 +1,148 @@
 schema_version: 2
 plugins:
+- name: powershell-code-execution
+  description: PowerShell code execution modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-code-execution/releases/assets/757253764
+    sha256: 5aeecf95ee4789863e274605bbe6ad2403354c34361d4e13c2bd76b667da5fe7
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-credentials
+  description: PowerShell credential modules (non-mimikatz)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-credentials/releases/assets/757253579
+    sha256: 270683659594069daa76254703f1015f945d7cd86b05e0a54e55b0f49d896492
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-exfiltration
+  description: PowerShell exfiltration modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-exfiltration/releases/assets/757254038
+    sha256: 6c090f2979e25c753046e63b001fdf8c4ba4589451ccfc252adaed515d199a92
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-exploitation
+  description: PowerShell exploitation modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-exploitation/releases/assets/757256792
+    sha256: f20fcc317b2a32861983308a2611fb70f2424ce0c47a1d0f91054073f25d0fa1
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-lateral-movement
+  description: PowerShell lateral movement modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-lateral-movement/releases/assets/757252659
+    sha256: 09b1176fce9beddb001a5a0f4064223105a196d03ff33bdd878ea56bc7eabf7e
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-management
+  description: PowerShell management modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-management/releases/assets/757257144
+    sha256: 386ac42ae8c19f5530b86d5a5a4348071e87ad65b1934f70fdf62cdff7c143bc
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-mimikatz
+  description: Mimikatz credential modules (Benjamin Delpy)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-mimikatz/releases/assets/757256047
+    sha256: dd3f9c235596d2ba0ea646a01e6b8e560f1c9bdbdfe1d3ca956e390729725e72
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-persistence
+  description: PowerShell persistence modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-persistence/releases/assets/757255584
+    sha256: f1cb7e9f4bd014b25e2978b68d8afa48d1c15248fa2875c50efad9e6321ca4b9
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-powerup
+  description: PowerUp privilege escalation modules (Will Schroeder)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-powerup/releases/assets/757253133
+    sha256: 9b80364deb50c11a233b3ccde13770b495b6790d71b39f1d7780fbb994c2dc72
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-powerview
+  description: PowerView AD enumeration modules (Will Schroeder)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-powerview/releases/assets/757253124
+    sha256: 847207a1cc8376ed32c6840a30a69e714bbd1688d7bdec9e88ac7bf6ea684e62
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-privesc
+  description: PowerShell privilege escalation modules (non-PowerUp)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-privesc/releases/assets/757257656
+    sha256: 2bd39cd06887a3c8519c76e6b052a0ccfb302331dcc8fb0bfa93a6dfbff153ec
+    plugin_api: 1
+    contents:
+    - modules
 - name: powershell-situational-awareness
   description: PowerShell situational awareness modules
   authors:
@@ -10,6 +153,123 @@ plugins:
   - name: 1.0.0
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-situational-awareness/releases/assets/757239942
     sha256: 8e11be32db431715f4abe6a5e3f25d17fc6d61fdf4a054d06659a5ff42c878bc
+    plugin_api: 1
+    contents:
+    - modules
+- name: powershell-trollsploit
+  description: PowerShell trollsploit modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-trollsploit/releases/assets/757257834
+    sha256: b116af2e1264257eeb9cf9fe07f61ddb6d0793b25faf3dada0f1dac54f8f07fa
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-collection
+  description: Python collection modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-python-collection/releases/assets/757258174
+    sha256: 3f9398ebd63a0bed06db72ba1f1aa21cd3378340c85e1dd7524b2495f177b8b0
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-credentials
+  description: Python credential modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-python-credentials/releases/assets/757256248
+    sha256: 9328dfcdf0959e6feee0b18408bbc88246b5ef48ad351c2cd94574da9597b5bc
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-lateral-movement
+  description: Python lateral movement and exploit modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-python-lateral-movement/releases/assets/757257263
+    sha256: ebbcdd094a0a8351808e53790856ff44e89327084ced3a9c74c9fb3ebd1546a4
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-management
+  description: Python management and code execution modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-python-management/releases/assets/757255671
+    sha256: 5613f81beb8565eafa8525c3978c6c8323ad984a661aee95e099176cc83fec65
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-persistence
+  description: Python persistence modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-python-persistence/releases/assets/757257651
+    sha256: 5a1add079b11160c33449496c365c86a396a6bbb8884f84eb85ea2b200c41004
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-privesc
+  description: Python privilege escalation modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-python-privesc/releases/assets/757255199
+    sha256: 1ba7312520c168daa8f947f60b07b47b045d692c2f6b29290edc4786ff1a024a
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-situational-awareness
+  description: Python situational awareness and discovery modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-python-situational-awareness/releases/assets/757257000
+    sha256: b3186299455db4566646bdecf140b9d3f5e1b650a982c448ed4cd7dabfee1f58
+    plugin_api: 1
+    contents:
+    - modules
+- name: python-trollsploit
+  description: Python trollsploit modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-python-trollsploit/releases/assets/757256615
+    sha256: 6c925c2f537e62e0b5f3fb4290884c703b18889e04627cf132d1887a49a78ce0
     plugin_api: 1
     contents:
     - modules
