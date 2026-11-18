@@ -382,3 +382,29 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+- name: csharp-ghostpack
+  description: GhostPack C# tools (SpecterOps)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-ghostpack/releases/assets/764416849
+    sha256: cd008a593940e34075e38949a806d46c3db4f72cfac6ab8e2c694bd98fc885e7
+    plugin_api: 1
+    contents:
+    - modules
+- name: csharp-sharpsploit
+  description: SharpSploit C# modules (cobbr/SharpSploit)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-sharpsploit/releases/assets/764417002
+    sha256: 43f8912eba0ca5f0f8f598b51f110b9736169cab255d98644b9331cee832751f
+    plugin_api: 1
+    contents:
+    - modules
