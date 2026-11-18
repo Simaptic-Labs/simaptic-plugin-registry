@@ -317,6 +317,31 @@ plugins:
       version: ==1.0.0
     - name: bof-trustedsec-sa
       version: ==1.0.0
+  - name: 1.2.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-default/releases/assets/764449557
+    sha256: 3656be57c8fba248f2be4a3cd055ea78991fea58f5838ea6b27e147e2819d23f
+    plugin_api: 1
+    dependencies:
+    - name: powershell-situational-awareness
+      version: ==1.0.0
+    - name: powershell-credentials
+      version: ==1.0.0
+    - name: powershell-management
+      version: ==1.0.0
+    - name: python-situational-awareness
+      version: ==1.0.0
+    - name: python-credentials
+      version: ==1.0.0
+    - name: python-management
+      version: ==1.0.0
+    - name: bof-trustedsec-sa
+      version: ==1.0.0
+    - name: csharp-core
+      version: ==1.0.0
+    - name: csharp-ghostpack
+      version: ==1.0.0
+    - name: csharp-sharpsploit
+      version: ==1.0.0
 - name: bof-credentials
   description: BOF credential modules (community)
   authors:
