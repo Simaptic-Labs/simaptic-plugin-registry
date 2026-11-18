@@ -298,3 +298,55 @@ plugins:
       version: ==1.0.0
     - name: python-management
       version: ==1.0.0
+- name: bof-credentials
+  description: BOF credential modules (community)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-bof-credentials/releases/assets/760940638
+    sha256: 4b38a2954e14887eb40d0c77e2cf5a80c7b52907818c814bcf3f8b0c4a9b9617
+    plugin_api: 1
+    contents:
+    - modules
+- name: bof-management
+  description: BOF management modules (community)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-bof-management/releases/assets/760940386
+    sha256: d9798432fef473047f099bb072730e0e1c629097322143707635cce5c5c0f713
+    plugin_api: 1
+    contents:
+    - modules
+- name: bof-outflank
+  description: Outflank BOF modules (Cornelis de Plaa)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-bof-outflank/releases/assets/760942539
+    sha256: a92e49f5a046237275986d4df921578d34c72529a777dc29b1e1245aa1810f4f
+    plugin_api: 1
+    contents:
+    - modules
+- name: bof-trustedsec-sa
+  description: TrustedSec situational awareness BOFs
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-bof-trustedsec-sa/releases/assets/760948103
+    sha256: b5a4ddfd4de890d444b1cec5e2bff6258d0c43f3837cbc58e60c08d38e9b64c8
+    plugin_api: 1
+    contents:
+    - modules
