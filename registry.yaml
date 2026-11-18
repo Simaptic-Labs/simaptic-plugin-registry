@@ -369,3 +369,16 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+- name: csharp-core
+  description: BC Security C# modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-core/releases/assets/764421835
+    sha256: 27a5f13a1a915f6c5c876d86ba7c6283caf73aecb50e81fb186ce34a3576be86
+    plugin_api: 1
+    contents:
+    - modules
