@@ -77,6 +77,12 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-lateral-movement/releases/assets/768022022
+    sha256: a096c1e3f5eba558f2960c39468cceff9051f17c06ac4b793b56ba59d14e3ac0
+    plugin_api: 1
+    contents:
+    - modules
 - name: powershell-management
   description: PowerShell management modules
   authors:
