@@ -342,6 +342,31 @@ plugins:
       version: ==1.0.0
     - name: csharp-sharpsploit
       version: ==1.0.0
+  - name: 1.3.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-default/releases/assets/766117358
+    sha256: 5a87b8753d82e2eb44aaf7ee5356383c4f7233fd842b273c6b05418603fb80a8
+    plugin_api: 1
+    dependencies:
+    - name: powershell-situational-awareness
+      version: ==1.0.0
+    - name: powershell-credentials
+      version: ==1.0.0
+    - name: powershell-management
+      version: ==1.0.0
+    - name: python-situational-awareness
+      version: ==1.0.0
+    - name: python-credentials
+      version: ==1.0.0
+    - name: python-management
+      version: ==1.0.0
+    - name: bof-trustedsec-sa
+      version: ==1.0.1
+    - name: csharp-core
+      version: ==1.1.0
+    - name: csharp-ghostpack
+      version: ==1.0.0
+    - name: csharp-sharpsploit
+      version: ==1.0.0
 - name: bof-credentials
   description: BOF credential modules (community)
   authors:
