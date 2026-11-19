@@ -500,3 +500,9 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-sharpsploit/releases/assets/768023262
+    sha256: c7e4f4b51ff268679889be361d7fae1457c59cfd0a5b98cb6f16b26aeef4981a
+    plugin_api: 1
+    contents:
+    - modules
