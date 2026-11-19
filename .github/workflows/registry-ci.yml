@@ -16,7 +16,7 @@ on:
 permissions:
   contents: read
 env:
-  EMPIRE_PACK_CI_SHA: '33efff75d6307607d67d002e633b30a3e638935a'
+  EMPIRE_PACK_CI_SHA: 'c8ea0e8eb28a78ffe49fcc9fcde85bbc50426a52'
 jobs:
   registry:
     runs-on: ubuntu-latest
