@@ -407,6 +407,12 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+  - name: 1.1.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-core/releases/assets/766039807
+    sha256: 0e4f7c92806f8f52bd2b8f3cd96de05d9316b63979b54912515dbee790fda1df
+    plugin_api: 1
+    contents:
+    - modules
 - name: csharp-ghostpack
   description: GhostPack C# tools (SpecterOps)
   authors:
