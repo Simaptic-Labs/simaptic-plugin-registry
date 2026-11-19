@@ -487,6 +487,12 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-ghostpack/releases/assets/768023681
+    sha256: b2d2d7cd54302bc7927de626efd6126ee92ff4e5c8cbf47cc357a3f611380a20
+    plugin_api: 1
+    contents:
+    - modules
 - name: csharp-sharpsploit
   description: SharpSploit C# modules (cobbr/SharpSploit)
   authors:
