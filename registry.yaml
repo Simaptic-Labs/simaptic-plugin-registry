@@ -355,6 +355,15 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-bof-credentials/releases/assets/766093935
+    sha256: d49a941c1b152d8f9f0c595aacceefec6a51bc042e6564c2c5ce2d5a9dce0d38
+    plugin_api: 1
+    contents:
+    - modules
+    dependencies:
+    - name: csharp-core
+      version: '>=1.1.0'
 - name: bof-management
   description: BOF management modules (community)
   authors:
