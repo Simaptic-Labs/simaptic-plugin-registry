@@ -688,3 +688,16 @@ plugins:
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
+- name: csharp-persistence
+  description: C# persistence modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-persistence/releases/assets/773222732
+    sha256: 0af5dbcb8b743c3e450aa84bdf104caac4971e95edba5e67e2241bbf41c49c3d
+    plugin_api: 1
+    contents:
+    - modules
