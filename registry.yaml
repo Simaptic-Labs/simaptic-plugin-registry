@@ -504,6 +504,15 @@ plugins:
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
+  - name: 1.1.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-bof-trustedsec-sa/releases/assets/770079291
+    sha256: 3788a3abdca434af31820f95e99ceeafc465ee99fa9176e7752956752b300616
+    plugin_api: 1
+    contents:
+    - modules
+    dependencies:
+    - name: csharp-core
+      version: '>=1.1.0'
 - name: csharp-core
   description: BC Security C# modules
   authors:
