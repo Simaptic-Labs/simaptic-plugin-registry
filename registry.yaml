@@ -688,3 +688,16 @@ plugins:
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
+- name: csharp-collection
+  description: C# collection modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-collection/releases/assets/773223409
+    sha256: da85b105d55960ae114c396625f244d7ab0dff01a1c993d84c226300357bd8ed
+    plugin_api: 1
+    contents:
+    - modules
