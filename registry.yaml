@@ -601,3 +601,16 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+- name: bof-yaxser
+  description: Yaxser BOF modules (CobaltStrike-BOF)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-bof-yaxser/releases/assets/772028682
+    sha256: 7c0ef3f925b2b20e8bfce01522d46d503db4a3b4019a4dba14e93a2e72e7e9c7
+    plugin_api: 1
+    contents:
+    - modules
