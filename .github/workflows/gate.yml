@@ -151,29 +151,36 @@ jobs:
             args+=(--ci-conclusion "$CI_CONCLUSION" --ci-head-sha "$CI_HEAD_SHA")
           fi
           python ci/registry-ci/gate.py "${args[@]}"
+      # Also runs when an earlier step failed before the PR was resolved: on
+      # workflow_run the CI run's head SHA is an 8.x PR head (Registry CI's
+      # pull_request trigger is 8.x-only), so the failure still reaches the PR.
       - name: Post the registry-gate status on the PR head
-        if: always() && steps.pr.outputs.pr != ''
+        if: |-
+          ${{ always() && (steps.pr.outputs.pr != '' ||
+          (failure() && github.event_name == 'workflow_run')) }}
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           PR_HEAD_SHA: ${{ steps.pr.outputs.head-sha }}
+          CI_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
           set -eu
           run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           state=error
-          desc="the gate crashed before deciding"
+          desc="the gate did not run or crashed before deciding"
           sha=""
           if [ -s gate-result.json ]; then
-            state=$(jq -r '.state' gate-result.json)
-            desc=$(jq -r '.description' gate-result.json)
-            sha=$(jq -r '.sha // ""' gate-result.json)
+            state=$(jq -r '.state' gate-result.json 2>/dev/null) || state=error
+            desc=$(jq -r '.description' gate-result.json 2>/dev/null) \
+              || desc="unreadable gate-result.json"
+            sha=$(jq -r '.sha // ""' gate-result.json 2>/dev/null) || sha=""
           fi
           case "$state" in
             success|failure|error) ;;
             *) state=error ;;
           esac
-          sha=${sha:-$PR_HEAD_SHA}
-          printf '%s' "$sha" | grep -Eq '^[0-9a-f]{40}$' \
+          sha=${sha:-${PR_HEAD_SHA:-$CI_HEAD_SHA}}
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]] \
             || { echo "::error::no PR head SHA to post the status on"; exit 1; }
           gh api "repos/$REPO/statuses/$sha" -f state="$state" \
             -f context=registry-gate -f description="${desc:0:140}" \
