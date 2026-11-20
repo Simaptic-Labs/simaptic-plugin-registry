@@ -711,6 +711,19 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+- name: csharp-lateral
+  description: C# lateral movement modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-lateral/releases/assets/773322376
+    sha256: 853dbc0d017a9d2b53a7869818e40d3ea488c29e8a83a335559937ca8b61f85b
+    plugin_api: 1
+    contents:
+    - modules
 - name: bof-espressocake
   description: EspressoCake BOF modules
   authors:
