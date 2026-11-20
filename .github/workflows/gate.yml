@@ -54,7 +54,7 @@ jobs:
         env:
           BOT_LOGIN: ${{ vars.CI_BOT_LOGIN }}
         run: |
-          echo "$EMPIRE_PACK_CI_SHA" | grep -Eq '^[0-9a-f]{40}$' \
+          [[ "$EMPIRE_PACK_CI_SHA" =~ ^[0-9a-f]{40}$ ]] \
             || { echo "::error::EMPIRE_PACK_CI_SHA must be a full commit SHA"; exit 1; }
           [ -n "$BOT_LOGIN" ] \
             || { echo "::error::repo variable CI_BOT_LOGIN is empty"; exit 1; }
@@ -62,22 +62,16 @@ jobs:
         id: pr
         env:
           GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          EVENT_NAME: ${{ github.event_name }}
           INPUT_PR: ${{ inputs.pr }}
           RUN_PR: ${{ github.event.workflow_run.pull_requests[0].number }}
-          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          CI_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
           set -eu
-          if [ "$EVENT_NAME" = workflow_dispatch ]; then
-            pr="$INPUT_PR"
-          else
-            pr="$RUN_PR"
-            if [ -z "$pr" ]; then
-              found=$(gh api --paginate "repos/$REPO/commits/$HEAD_SHA/pulls" \
-                --jq '.[] | select(.base.ref == "8.x") | .number')
-              pr="${found%%$'\n'*}"
-            fi
+          pr="${INPUT_PR:-$RUN_PR}"
+          if [ -z "$pr" ] && [ "$GITHUB_EVENT_NAME" = workflow_run ]; then
+            found=$(gh api --paginate "repos/$GITHUB_REPOSITORY/commits/$CI_HEAD_SHA/pulls" \
+              --jq '.[] | select(.base.ref == "8.x") | .number')
+            pr="${found%%$'\n'*}"
           fi
           if [ -z "$pr" ]; then
             echo "::notice::No 8.x pull request found for this run; nothing to gate."
@@ -86,7 +80,7 @@ jobs:
           case "$pr" in
             *[!0-9]*) echo "::error::pull request number is not numeric"; exit 1 ;;
           esac
-          info=$(gh api "repos/$REPO/pulls/$pr" --jq '"\(.base.ref) \(.head.sha)"')
+          info=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$pr" --jq '"\(.base.ref) \(.head.sha)"')
           base=${info%% *}
           head=${info#* }
           if [ "$base" != "8.x" ]; then
@@ -141,14 +135,13 @@ jobs:
           GITHUB_TOKEN_MERGE: ${{ steps.merge-token.outputs.token }}
           BOT_LOGIN: ${{ vars.CI_BOT_LOGIN }}
           PR: ${{ steps.pr.outputs.pr }}
-          EVENT_NAME: ${{ github.event_name }}
           CI_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
           CI_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
           set -eu
           args=(--pr "$PR" --bot-login "$BOT_LOGIN" --exempt ci/release-origin-exempt.yaml
             --result-file gate-result.json)
-          if [ "$EVENT_NAME" = workflow_run ]; then
+          if [ "$GITHUB_EVENT_NAME" = workflow_run ]; then
             args+=(--ci-conclusion "$CI_CONCLUSION" --ci-head-sha "$CI_HEAD_SHA")
           fi
           python ci/registry-ci/gate.py "${args[@]}"
@@ -161,7 +154,6 @@ jobs:
           (failure() && github.event_name == 'workflow_run')) }}
         env:
           GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
           PR_HEAD_SHA: ${{ steps.pr.outputs.head-sha }}
           CI_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
@@ -183,6 +175,6 @@ jobs:
           sha=${sha:-${PR_HEAD_SHA:-$CI_HEAD_SHA}}
           [[ "$sha" =~ ^[0-9a-f]{40}$ ]] \
             || { echo "::error::no PR head SHA to post the status on"; exit 1; }
-          gh api "repos/$REPO/statuses/$sha" -f state="$state" \
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$sha" -f state="$state" \
             -f context=registry-gate -f description="${desc:0:140}" \
             -f target_url="$run_url" > /dev/null
