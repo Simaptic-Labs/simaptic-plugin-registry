@@ -1,17 +1,18 @@
 name: Registry reconcile
 # Lives on the registry's default branch (main, the v7 registry) because
 # workflow_run and schedule only run from the default branch. It reads registry
-# 8.x, empire-default, Empire and the bundle repo as data through the API; it
-# never checks out or runs registry code. Pin EMPIRE_PACK_CI_SHA to a full
-# empire-pack-ci commit SHA; the job refuses anything else.
+# 8.x, empire-default, Empire-Sponsors and the bundle repo as data through the
+# API; it never checks out or runs registry code. Pin EMPIRE_PACK_CI_SHA to a
+# full empire-pack-ci commit SHA; the job refuses anything else.
 # Re-pin it after the pack-ci release-automation PR merges (the current value is
 # a pre-merge local commit).
 # Owner setup at rollout: repo variable CI_BOT_LOGIN (the job fails if it is
 # empty) and secrets CI_APP_ID / CI_APP_PRIVATE_KEY.
-# Credentials: a GitHub App. GITHUB_TOKEN_READ is one read-only owner-wide token
-# (contents, pull-requests, actions read) covering the registry, empire-default,
-# Empire-Sponsors and empire-module-bundle. GITHUB_TOKEN_DISPATCH is actions
-# write on empire-default, empire-pack-ci and the registry only.
+# Credentials: a GitHub App. GITHUB_TOKEN_READ is one read-only token (contents,
+# pull-requests read) scoped to the repos reconcile reads: empire-pack-ci (the
+# checkout), the registry, empire-default, Empire-Sponsors and
+# empire-module-bundle. GITHUB_TOKEN_DISPATCH is actions write on
+# empire-default, empire-pack-ci and the registry only.
 on:
   workflow_run:
     workflows: ['Registry CI']
@@ -54,9 +55,14 @@ jobs:
           app-id: ${{ secrets.CI_APP_ID }}
           private-key: ${{ secrets.CI_APP_PRIVATE_KEY }}
           owner: BC-SECURITY
+          repositories: |
+            empire-pack-ci
+            Empire-Plugin-Registry-Sponsors
+            empire-default
+            Empire-Sponsors
+            empire-module-bundle
           permission-contents: read
           permission-pull-requests: read
-          permission-actions: read
       - name: Check out empire-pack-ci at the pinned SHA
         uses: actions/checkout@v7
         with:
