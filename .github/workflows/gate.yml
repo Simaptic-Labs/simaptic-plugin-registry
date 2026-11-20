@@ -157,10 +157,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           PR_HEAD_SHA: ${{ steps.pr.outputs.head-sha }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{
-            github.run_id }}
         run: |
           set -eu
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           state=error
           desc="the gate crashed before deciding"
           sha=""
@@ -178,4 +177,4 @@ jobs:
             || { echo "::error::no PR head SHA to post the status on"; exit 1; }
           gh api "repos/$REPO/statuses/$sha" -f state="$state" \
             -f context=registry-gate -f description="${desc:0:140}" \
-            -f target_url="$RUN_URL" > /dev/null
+            -f target_url="$run_url" > /dev/null
