@@ -4,8 +4,6 @@ name: Registry reconcile
 # 8.x, empire-default, Empire-Sponsors and the bundle repo as data through the
 # API; it never checks out or runs registry code. Pin EMPIRE_PACK_CI_SHA to a
 # full empire-pack-ci commit SHA; the job refuses anything else.
-# Re-pin it after the pack-ci release-automation PR merges (the current value is
-# a pre-merge local commit).
 # Owner setup at rollout: repo variable CI_BOT_LOGIN (the job fails if it is
 # empty) and secrets CI_APP_ID / CI_APP_PRIVATE_KEY.
 # Credentials: a GitHub App. GITHUB_TOKEN_READ is one read-only token (contents,
@@ -24,7 +22,7 @@ on:
 permissions:
   contents: read
 env:
-  EMPIRE_PACK_CI_SHA: '69f6ecb387a7db183501e289b91efe4081454754'
+  EMPIRE_PACK_CI_SHA: 'e3842d1b694c0670dac2387a3b54da24e9ed6641'
 concurrency:
   group: reconcile
   cancel-in-progress: false
