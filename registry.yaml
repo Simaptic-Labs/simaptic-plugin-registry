@@ -630,3 +630,16 @@ plugins:
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
+- name: csharp-ccob
+  description: CCob C# modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-ccob/releases/assets/772028986
+    sha256: 11e15e52cc5d9ae1386b7d44d3c28c457e1d67d69446f3e7a0b9e0faeb385729
+    plugin_api: 1
+    contents:
+    - modules
