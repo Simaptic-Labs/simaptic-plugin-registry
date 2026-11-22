@@ -13,6 +13,32 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_code_execution_compile_after_delivery
+    - powershell_code_execution_invoke_bits_transfer
+    - powershell_code_execution_invoke_boolang
+    - powershell_code_execution_invoke_chm
+    - powershell_code_execution_invoke_clearscript
+    - powershell_code_execution_invoke_cmstp
+    - powershell_code_execution_invoke_dllinjection
+    - powershell_code_execution_invoke_indirect_execution
+    - powershell_code_execution_invoke_installutil
+    - powershell_code_execution_invoke_ironpython
+    - powershell_code_execution_invoke_ironpython3
+    - powershell_code_execution_invoke_jsc
+    - powershell_code_execution_invoke_mshta
+    - powershell_code_execution_invoke_msiexec
+    - powershell_code_execution_invoke_ntsd
+    - powershell_code_execution_invoke_reflectivepeinjection
+    - powershell_code_execution_invoke_regasm
+    - powershell_code_execution_invoke_regsvr32
+    - powershell_code_execution_invoke_rundll32
+    - powershell_code_execution_invoke_script
+    - powershell_code_execution_invoke_shellcode
+    - powershell_code_execution_invoke_shellcodemsil
+    - powershell_code_execution_invoke_signed_script
+    - powershell_code_execution_invoke_ssharp
+    - powershell_code_execution_thread_execution_hijack
 - name: powershell-credentials
   description: PowerShell credential modules (non-mimikatz)
   authors:
@@ -26,12 +52,48 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_credentials_cached_domain_creds
+    - powershell_credentials_credential_injection
+    - powershell_credentials_domainpasswordspray
+    - powershell_credentials_enum_cred_store
+    - powershell_credentials_get_lapspasswords
+    - powershell_credentials_invoke_internal_monologue
+    - powershell_credentials_invoke_kerberoast
+    - powershell_credentials_invoke_ntlmextract
+    - powershell_credentials_invoke_vssextract
+    - powershell_credentials_keylogger
+    - powershell_credentials_powerdump
+    - powershell_credentials_sessiongopher
+    - powershell_credentials_sharpsecdump
+    - powershell_credentials_tokens
+    - powershell_credentials_usbkeylogger
+    - powershell_credentials_vault_credential
+    - powershell_credentials_veeamgetcreds
   - name: 1.0.1
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-credentials/releases/assets/768020714
     sha256: aa00a4006a7dbcbb90e628cd78e29912414051e3d92848fd59537c78d9c1375b
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_credentials_cached_domain_creds
+    - powershell_credentials_credential_injection
+    - powershell_credentials_domainpasswordspray
+    - powershell_credentials_enum_cred_store
+    - powershell_credentials_get_lapspasswords
+    - powershell_credentials_invoke_internal_monologue
+    - powershell_credentials_invoke_kerberoast
+    - powershell_credentials_invoke_ntlmextract
+    - powershell_credentials_invoke_vssextract
+    - powershell_credentials_keylogger
+    - powershell_credentials_powerdump
+    - powershell_credentials_sessiongopher
+    - powershell_credentials_sharpsecdump
+    - powershell_credentials_tokens
+    - powershell_credentials_usbkeylogger
+    - powershell_credentials_vault_credential
+    - powershell_credentials_veeamgetcreds
 - name: powershell-exfiltration
   description: PowerShell exfiltration modules
   authors:
@@ -45,6 +107,12 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_exfiltration_egresscheck
+    - powershell_exfiltration_exfil_dropbox
+    - powershell_exfiltration_invoke_exfil_protocol
+    - powershell_exfiltration_invoke_exfildatatogithub
+    - powershell_exfiltration_psransom
 - name: powershell-exploitation
   description: PowerShell exploitation modules
   authors:
@@ -58,12 +126,22 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_exploitation_exploit_eternalblue
+    - powershell_exploitation_exploit_jboss
+    - powershell_exploitation_exploit_jenkins
+    - powershell_exploitation_invoke_spoolsample
   - name: 1.0.1
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-exploitation/releases/assets/768021280
     sha256: 78e78fa6946cdb7cff94ff87c0a077523877bfa6a7114269497918e3673bef5f
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_exploitation_exploit_eternalblue
+    - powershell_exploitation_exploit_jboss
+    - powershell_exploitation_exploit_jenkins
+    - powershell_exploitation_invoke_spoolsample
 - name: powershell-lateral-movement
   description: PowerShell lateral movement modules
   authors:
@@ -77,12 +155,42 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_lateral_movement_inveigh_relay
+    - powershell_lateral_movement_invoke_dcom
+    - powershell_lateral_movement_invoke_executemsbuild
+    - powershell_lateral_movement_invoke_portfwd
+    - powershell_lateral_movement_invoke_psexec
+    - powershell_lateral_movement_invoke_psremoting
+    - powershell_lateral_movement_invoke_rdphijack
+    - powershell_lateral_movement_invoke_smbexec
+    - powershell_lateral_movement_invoke_sqloscmd
+    - powershell_lateral_movement_invoke_sshcommand
+    - powershell_lateral_movement_invoke_wmi
+    - powershell_lateral_movement_invoke_wmi_debugger
+    - powershell_lateral_movement_jenkins_script_console
+    - powershell_lateral_movement_new_gpo_immediate_task
   - name: 1.0.1
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-lateral-movement/releases/assets/768022022
     sha256: a096c1e3f5eba558f2960c39468cceff9051f17c06ac4b793b56ba59d14e3ac0
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_lateral_movement_inveigh_relay
+    - powershell_lateral_movement_invoke_dcom
+    - powershell_lateral_movement_invoke_executemsbuild
+    - powershell_lateral_movement_invoke_portfwd
+    - powershell_lateral_movement_invoke_psexec
+    - powershell_lateral_movement_invoke_psremoting
+    - powershell_lateral_movement_invoke_rdphijack
+    - powershell_lateral_movement_invoke_smbexec
+    - powershell_lateral_movement_invoke_sqloscmd
+    - powershell_lateral_movement_invoke_sshcommand
+    - powershell_lateral_movement_invoke_wmi
+    - powershell_lateral_movement_invoke_wmi_debugger
+    - powershell_lateral_movement_jenkins_script_console
+    - powershell_lateral_movement_new_gpo_immediate_task
 - name: powershell-management
   description: PowerShell management modules
   authors:
@@ -96,6 +204,54 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_collection_stage_local_data
+    - powershell_management_base64_encode_file
+    - powershell_management_clear_command_history
+    - powershell_management_disable_firewall
+    - powershell_management_disable_rdp
+    - powershell_management_downgrade_account
+    - powershell_management_enable_multi_rdp
+    - powershell_management_enable_rdp
+    - powershell_management_fsutil_indicator_removal
+    - powershell_management_get_domain_sid
+    - powershell_management_hide_artifacts
+    - powershell_management_honeyhash
+    - powershell_management_impair_history_logging
+    - powershell_management_install_root_certificate
+    - powershell_management_invoke_bypass
+    - powershell_management_invoke_downloadfile
+    - powershell_management_invoke_sharpchisel
+    - powershell_management_invoke_socksproxy
+    - powershell_management_lock
+    - powershell_management_logoff
+    - powershell_management_mailraider_disable_security
+    - powershell_management_mailraider_get_emailitems
+    - powershell_management_mailraider_get_subfolders
+    - powershell_management_mailraider_mail_search
+    - powershell_management_mailraider_search_gal
+    - powershell_management_mailraider_send_mail
+    - powershell_management_mailraider_view_email
+    - powershell_management_masquerade_file
+    - powershell_management_masquerade_location
+    - powershell_management_phant0m
+    - powershell_management_powercat
+    - powershell_management_psinject
+    - powershell_management_reflective_inject
+    - powershell_management_remove_network_shares
+    - powershell_management_rename_system_utilities
+    - powershell_management_restart
+    - powershell_management_runas
+    - powershell_management_shinject
+    - powershell_management_sid_to_user
+    - powershell_management_spawn
+    - powershell_management_spawnas
+    - powershell_management_start_processasuser
+    - powershell_management_timestomp
+    - powershell_management_user_to_sid
+    - powershell_management_vnc
+    - powershell_management_wdigest_downgrade
+    - powershell_management_zipfolder
 - name: powershell-mimikatz
   description: Mimikatz credential modules (Benjamin Delpy)
   authors:
@@ -109,6 +265,24 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_credentials_mimikatz_cache
+    - powershell_credentials_mimikatz_certs
+    - powershell_credentials_mimikatz_command
+    - powershell_credentials_mimikatz_dcsync
+    - powershell_credentials_mimikatz_dcsync_hashdump
+    - powershell_credentials_mimikatz_extract_tickets
+    - powershell_credentials_mimikatz_golden_ticket
+    - powershell_credentials_mimikatz_keys
+    - powershell_credentials_mimikatz_logonpasswords
+    - powershell_credentials_mimikatz_lsadump
+    - powershell_credentials_mimikatz_mimitokens
+    - powershell_credentials_mimikatz_pth
+    - powershell_credentials_mimikatz_purge
+    - powershell_credentials_mimikatz_sam
+    - powershell_credentials_mimikatz_silver_ticket
+    - powershell_credentials_mimikatz_terminal_server
+    - powershell_credentials_mimikatz_trust_keys
 - name: powershell-persistence
   description: PowerShell persistence modules
   authors:
@@ -122,6 +296,34 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_persistence_elevated_hidden_user
+    - powershell_persistence_elevated_registry
+    - powershell_persistence_elevated_rid_hijack
+    - powershell_persistence_elevated_safe_mode_persistence
+    - powershell_persistence_elevated_schtasks
+    - powershell_persistence_elevated_wmi
+    - powershell_persistence_elevated_wmi_updater
+    - powershell_persistence_misc_add_netuser
+    - powershell_persistence_misc_add_sid_history
+    - powershell_persistence_misc_debugger
+    - powershell_persistence_misc_disable_machine_acct_change
+    - powershell_persistence_misc_get_ssps
+    - powershell_persistence_misc_install_ssp
+    - powershell_persistence_misc_memssp
+    - powershell_persistence_misc_skeleton_key
+    - powershell_persistence_powerbreach_deaduser
+    - powershell_persistence_powerbreach_eventlog
+    - powershell_persistence_powerbreach_resolver
+    - powershell_persistence_user_change_default_file_association
+    - powershell_persistence_user_logon_script
+    - powershell_persistence_user_office_template_macro
+    - powershell_persistence_user_screensaver_persistence
+    - powershell_persistence_user_windows_terminal_profile
+    - powershell_persistence_userland_backdoor_lnk
+    - powershell_persistence_userland_phishing_lnk
+    - powershell_persistence_userland_registry
+    - powershell_persistence_userland_schtasks
 - name: powershell-powerup
   description: PowerUp privilege escalation modules (Will Schroeder)
   authors:
@@ -135,6 +337,15 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_privesc_powerup_service_exe_restore
+    - powershell_privesc_powerup_service_exe_stager
+    - powershell_privesc_powerup_service_exe_useradd
+    - powershell_privesc_powerup_service_stager
+    - powershell_privesc_powerup_service_useradd
+    - powershell_privesc_powerup_write_dllhijacker
+    - powershell_situational_awareness_host_powerup_allchecks
+    - powershell_situational_awareness_host_powerup_find_dllhijack
 - name: powershell-powerview
   description: PowerView AD enumeration modules (Will Schroeder)
   authors:
@@ -148,6 +359,41 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_situational_awareness_network_powerview_find_foreign_group
+    - powershell_situational_awareness_network_powerview_find_foreign_user
+    - powershell_situational_awareness_network_powerview_find_gpo_computer_admin
+    - powershell_situational_awareness_network_powerview_find_gpo_location
+    - powershell_situational_awareness_network_powerview_find_localadmin_access
+    - powershell_situational_awareness_network_powerview_find_managed_security_group
+    - powershell_situational_awareness_network_powerview_get_cached_rdpconnection
+    - powershell_situational_awareness_network_powerview_get_computer
+    - powershell_situational_awareness_network_powerview_get_dfs_share
+    - powershell_situational_awareness_network_powerview_get_domain_controller
+    - powershell_situational_awareness_network_powerview_get_domain_policy
+    - powershell_situational_awareness_network_powerview_get_domain_trust
+    - powershell_situational_awareness_network_powerview_get_fileserver
+    - powershell_situational_awareness_network_powerview_get_forest
+    - powershell_situational_awareness_network_powerview_get_forest_domain
+    - powershell_situational_awareness_network_powerview_get_gpo
+    - powershell_situational_awareness_network_powerview_get_gpo_computer
+    - powershell_situational_awareness_network_powerview_get_group
+    - powershell_situational_awareness_network_powerview_get_group_member
+    - powershell_situational_awareness_network_powerview_get_localgroup
+    - powershell_situational_awareness_network_powerview_get_loggedon
+    - powershell_situational_awareness_network_powerview_get_object_acl
+    - powershell_situational_awareness_network_powerview_get_ou
+    - powershell_situational_awareness_network_powerview_get_rdp_session
+    - powershell_situational_awareness_network_powerview_get_session
+    - powershell_situational_awareness_network_powerview_get_site
+    - powershell_situational_awareness_network_powerview_get_subnet
+    - powershell_situational_awareness_network_powerview_get_subnet_ranges
+    - powershell_situational_awareness_network_powerview_get_user
+    - powershell_situational_awareness_network_powerview_map_domain_trust
+    - powershell_situational_awareness_network_powerview_process_hunter
+    - powershell_situational_awareness_network_powerview_set_ad_object
+    - powershell_situational_awareness_network_powerview_share_finder
+    - powershell_situational_awareness_network_powerview_user_hunter
 - name: powershell-privesc
   description: PowerShell privilege escalation modules (non-PowerUp)
   authors:
@@ -161,6 +407,26 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_privesc_ask
+    - powershell_privesc_bypassuac
+    - powershell_privesc_bypassuac_env
+    - powershell_privesc_bypassuac_eventvwr
+    - powershell_privesc_bypassuac_fodhelper
+    - powershell_privesc_bypassuac_fodhelper_progids
+    - powershell_privesc_bypassuac_sdctlbypass
+    - powershell_privesc_bypassuac_tokenmanipulation
+    - powershell_privesc_bypassuac_wscript
+    - powershell_privesc_getsystem
+    - powershell_privesc_gpp
+    - powershell_privesc_mcafee_sitelist
+    - powershell_privesc_ms16_032
+    - powershell_privesc_ms16_135
+    - powershell_privesc_printdemon
+    - powershell_privesc_printnightmare
+    - powershell_privesc_sweetpotato
+    - powershell_privesc_tater
+    - powershell_privesc_zerologon
 - name: powershell-situational-awareness
   description: PowerShell situational awareness modules
   authors:
@@ -174,12 +440,150 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_situational_awareness_host_antivirusproduct
+    - powershell_situational_awareness_host_applockerstatus
+    - powershell_situational_awareness_host_browser_data
+    - powershell_situational_awareness_host_chromedump
+    - powershell_situational_awareness_host_clipboard_monitor
+    - powershell_situational_awareness_host_computerdetails
+    - powershell_situational_awareness_host_dir_list
+    - powershell_situational_awareness_host_dnsserver
+    - powershell_situational_awareness_host_fetch_brute_local
+    - powershell_situational_awareness_host_file_finder
+    - powershell_situational_awareness_host_find_fruit
+    - powershell_situational_awareness_host_find_interesting_file
+    - powershell_situational_awareness_host_findtrusteddocuments
+    - powershell_situational_awareness_host_foxdump
+    - powershell_situational_awareness_host_get_indexed_item
+    - powershell_situational_awareness_host_get_pathacl
+    - powershell_situational_awareness_host_get_proxy
+    - powershell_situational_awareness_host_get_sql_column_sample_data
+    - powershell_situational_awareness_host_get_sql_query
+    - powershell_situational_awareness_host_get_uaclevel
+    - powershell_situational_awareness_host_get_winupdates
+    - powershell_situational_awareness_host_hostrecon
+    - powershell_situational_awareness_host_inveigh
+    - powershell_situational_awareness_host_ipconfig
+    - powershell_situational_awareness_host_minidump
+    - powershell_situational_awareness_host_monitortcpconnections
+    - powershell_situational_awareness_host_netripper
+    - powershell_situational_awareness_host_ninjacopy
+    - powershell_situational_awareness_host_packet_capture
+    - powershell_situational_awareness_host_paranoia
+    - powershell_situational_awareness_host_privesccheck
+    - powershell_situational_awareness_host_processes
+    - powershell_situational_awareness_host_prompt
+    - powershell_situational_awareness_host_route
+    - powershell_situational_awareness_host_sauroneye
+    - powershell_situational_awareness_host_screenshot
+    - powershell_situational_awareness_host_sharpchromium
+    - powershell_situational_awareness_host_sharploginprompt
+    - powershell_situational_awareness_host_sherlock
+    - powershell_situational_awareness_host_system_language
+    - powershell_situational_awareness_host_toasted
+    - powershell_situational_awareness_host_vaults_add_keepass_config_trigger
+    - powershell_situational_awareness_host_vaults_find_keepass_config
+    - powershell_situational_awareness_host_vaults_get_keepass_config_trigger
+    - powershell_situational_awareness_host_vaults_keethief
+    - powershell_situational_awareness_host_vaults_remove_keepass_config_trigger
+    - powershell_situational_awareness_host_vm_detection
+    - powershell_situational_awareness_host_watson
+    - powershell_situational_awareness_host_webcamrecorder
+    - powershell_situational_awareness_host_winenum
+    - powershell_situational_awareness_host_winpeas
+    - powershell_situational_awareness_host_wiretap
+    - powershell_situational_awareness_network_arpscan
+    - powershell_situational_awareness_network_get_kerberos_service_ticket
+    - powershell_situational_awareness_network_get_spn
+    - powershell_situational_awareness_network_get_sql_instance_domain
+    - powershell_situational_awareness_network_get_sql_server_info
+    - powershell_situational_awareness_network_get_sql_server_login_default_pw
+    - powershell_situational_awareness_network_http_login
+    - powershell_situational_awareness_network_portscan
+    - powershell_situational_awareness_network_powermad_get_adidns_permission
+    - powershell_situational_awareness_network_powermad_get_adidns_zone
+    - powershell_situational_awareness_network_reverse_dns
+    - powershell_situational_awareness_network_smbautobrute
+    - powershell_situational_awareness_network_smblogin
+    - powershell_situational_awareness_network_smbscanner
+    - powershell_situational_awareness_network_web_beacon
+    - powershell_situational_awareness_network_wifi_discovery
   - name: 1.0.1
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-situational-awareness/releases/assets/768021217
     sha256: 13f87bee6c29dba081148a65d2b3ef8f593ad8ea87b9356202730d4581958891
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_situational_awareness_host_antivirusproduct
+    - powershell_situational_awareness_host_applockerstatus
+    - powershell_situational_awareness_host_browser_data
+    - powershell_situational_awareness_host_chromedump
+    - powershell_situational_awareness_host_clipboard_monitor
+    - powershell_situational_awareness_host_computerdetails
+    - powershell_situational_awareness_host_dir_list
+    - powershell_situational_awareness_host_dnsserver
+    - powershell_situational_awareness_host_fetch_brute_local
+    - powershell_situational_awareness_host_file_finder
+    - powershell_situational_awareness_host_find_fruit
+    - powershell_situational_awareness_host_find_interesting_file
+    - powershell_situational_awareness_host_findtrusteddocuments
+    - powershell_situational_awareness_host_foxdump
+    - powershell_situational_awareness_host_get_indexed_item
+    - powershell_situational_awareness_host_get_pathacl
+    - powershell_situational_awareness_host_get_proxy
+    - powershell_situational_awareness_host_get_sql_column_sample_data
+    - powershell_situational_awareness_host_get_sql_query
+    - powershell_situational_awareness_host_get_uaclevel
+    - powershell_situational_awareness_host_get_winupdates
+    - powershell_situational_awareness_host_hostrecon
+    - powershell_situational_awareness_host_inveigh
+    - powershell_situational_awareness_host_ipconfig
+    - powershell_situational_awareness_host_minidump
+    - powershell_situational_awareness_host_monitortcpconnections
+    - powershell_situational_awareness_host_netripper
+    - powershell_situational_awareness_host_ninjacopy
+    - powershell_situational_awareness_host_packet_capture
+    - powershell_situational_awareness_host_paranoia
+    - powershell_situational_awareness_host_privesccheck
+    - powershell_situational_awareness_host_processes
+    - powershell_situational_awareness_host_prompt
+    - powershell_situational_awareness_host_route
+    - powershell_situational_awareness_host_sauroneye
+    - powershell_situational_awareness_host_screenshot
+    - powershell_situational_awareness_host_sharpchromium
+    - powershell_situational_awareness_host_sharploginprompt
+    - powershell_situational_awareness_host_sherlock
+    - powershell_situational_awareness_host_system_language
+    - powershell_situational_awareness_host_toasted
+    - powershell_situational_awareness_host_vaults_add_keepass_config_trigger
+    - powershell_situational_awareness_host_vaults_find_keepass_config
+    - powershell_situational_awareness_host_vaults_get_keepass_config_trigger
+    - powershell_situational_awareness_host_vaults_keethief
+    - powershell_situational_awareness_host_vaults_remove_keepass_config_trigger
+    - powershell_situational_awareness_host_vm_detection
+    - powershell_situational_awareness_host_watson
+    - powershell_situational_awareness_host_webcamrecorder
+    - powershell_situational_awareness_host_winenum
+    - powershell_situational_awareness_host_winpeas
+    - powershell_situational_awareness_host_wiretap
+    - powershell_situational_awareness_network_arpscan
+    - powershell_situational_awareness_network_get_kerberos_service_ticket
+    - powershell_situational_awareness_network_get_spn
+    - powershell_situational_awareness_network_get_sql_instance_domain
+    - powershell_situational_awareness_network_get_sql_server_info
+    - powershell_situational_awareness_network_get_sql_server_login_default_pw
+    - powershell_situational_awareness_network_http_login
+    - powershell_situational_awareness_network_portscan
+    - powershell_situational_awareness_network_powermad_get_adidns_permission
+    - powershell_situational_awareness_network_powermad_get_adidns_zone
+    - powershell_situational_awareness_network_reverse_dns
+    - powershell_situational_awareness_network_smbautobrute
+    - powershell_situational_awareness_network_smblogin
+    - powershell_situational_awareness_network_smbscanner
+    - powershell_situational_awareness_network_web_beacon
+    - powershell_situational_awareness_network_wifi_discovery
 - name: powershell-trollsploit
   description: PowerShell trollsploit modules
   authors:
@@ -193,6 +597,17 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - powershell_trollsploit_get_schwifty
+    - powershell_trollsploit_invoke_bsod
+    - powershell_trollsploit_message
+    - powershell_trollsploit_process_killer
+    - powershell_trollsploit_rick_ascii
+    - powershell_trollsploit_rick_astley
+    - powershell_trollsploit_thunderstruck
+    - powershell_trollsploit_voicetroll
+    - powershell_trollsploit_wallpaper
+    - powershell_trollsploit_wlmdr
 - name: python-collection
   description: Python collection modules
   authors:
@@ -206,6 +621,33 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - python_collection_linux_hashdump
+    - python_collection_linux_keylogger
+    - python_collection_linux_mimipenguin
+    - python_collection_linux_pillage_user
+    - python_collection_linux_sniffer
+    - python_collection_linux_xkeylogger
+    - python_collection_osx_browser_dump
+    - python_collection_osx_clipboard
+    - python_collection_osx_hashdump
+    - python_collection_osx_imessage_dump
+    - python_collection_osx_kerberosdump
+    - python_collection_osx_keychaindump
+    - python_collection_osx_keychaindump_chainbreaker
+    - python_collection_osx_keychaindump_decrypt
+    - python_collection_osx_keylogger
+    - python_collection_osx_native_screenshot
+    - python_collection_osx_native_screenshot_mss
+    - python_collection_osx_osx_mic_record
+    - python_collection_osx_pillage_user
+    - python_collection_osx_prompt
+    - python_collection_osx_screensaver_alleyoop
+    - python_collection_osx_screenshot
+    - python_collection_osx_search_email
+    - python_collection_osx_sniffer
+    - python_collection_osx_webcam
+    - python_collection_windows_ticketdumper
 - name: python-credentials
   description: Python credential modules
   authors:
@@ -219,6 +661,11 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - python_credentials_aws_imds
+    - python_credentials_linux_keyring
+    - python_credentials_linux_proc_credential_dump
+    - python_credentials_steal_browser_cookies
 - name: python-lateral-movement
   description: Python lateral movement and exploit modules
   authors:
@@ -232,6 +679,10 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - python_exploit_web_jboss_jmx
+    - python_lateral_movement_multi_ssh_command
+    - python_lateral_movement_multi_ssh_launcher
 - name: python-management
   description: Python management and code execution modules
   authors:
@@ -245,6 +696,18 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - python_code_execution_invoke_script
+    - python_code_execution_powershell_execution
+    - python_management_linux_clear_command_history
+    - python_management_linux_disable_firewall
+    - python_management_linux_hide_artifacts
+    - python_management_linux_impair_history_logging
+    - python_management_multi_kerberos_inject
+    - python_management_multi_socks
+    - python_management_multi_spawn
+    - python_management_osx_screen_sharing
+    - python_management_osx_shellcodeinject64
 - name: python-persistence
   description: Python persistence modules
   authors:
@@ -258,6 +721,17 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - python_persistence_linux_at_job
+    - python_persistence_multi_crontab
+    - python_persistence_multi_desktopfile
+    - python_persistence_osx_createhijacker
+    - python_persistence_osx_launchagent
+    - python_persistence_osx_launchagentuserlandpersistence
+    - python_persistence_osx_loginhook
+    - python_persistence_osx_mail
+    - python_persistence_osx_removelaunchagent
+    - python_persistence_python_startup_hook
 - name: python-privesc
   description: Python privilege escalation modules
   authors:
@@ -271,6 +745,16 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - python_privesc_linux_linux_priv_checker
+    - python_privesc_linux_unix_privesc_check
+    - python_privesc_multi_bashdoor
+    - python_privesc_multi_cve_2021_3560
+    - python_privesc_multi_cve_2021_4034
+    - python_privesc_multi_sudo_spawn
+    - python_privesc_osx_dyld_print_to_file
+    - python_privesc_osx_piggyback
+    - python_privesc_windows_get_gpppasswords
 - name: python-situational-awareness
   description: Python situational awareness and discovery modules
   authors:
@@ -284,6 +768,39 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - python_discovery_nameserver
+    - python_situational_awareness_host_multi_linpeas
+    - python_situational_awareness_host_multi_suidguidsearch
+    - python_situational_awareness_host_multi_worldwriteablefilesearch
+    - python_situational_awareness_host_osx_hijackscanner
+    - python_situational_awareness_host_osx_situational_awareness
+    - python_situational_awareness_host_processes
+    - python_situational_awareness_host_system_language
+    - python_situational_awareness_host_vm_detection
+    - python_situational_awareness_network_active_directory_dscl_get_groupmembers
+    - python_situational_awareness_network_active_directory_dscl_get_groups
+    - python_situational_awareness_network_active_directory_dscl_get_users
+    - python_situational_awareness_network_active_directory_get_computers
+    - python_situational_awareness_network_active_directory_get_domaincontrollers
+    - python_situational_awareness_network_active_directory_get_fileservers
+    - python_situational_awareness_network_active_directory_get_groupmembers
+    - python_situational_awareness_network_active_directory_get_groupmemberships
+    - python_situational_awareness_network_active_directory_get_groups
+    - python_situational_awareness_network_active_directory_get_ous
+    - python_situational_awareness_network_active_directory_get_userinformation
+    - python_situational_awareness_network_active_directory_get_users
+    - python_situational_awareness_network_dcos_chronos_api_add_job
+    - python_situational_awareness_network_dcos_chronos_api_delete_job
+    - python_situational_awareness_network_dcos_chronos_api_start_job
+    - python_situational_awareness_network_dcos_etcd_crawler
+    - python_situational_awareness_network_dcos_marathon_api_create_start_app
+    - python_situational_awareness_network_dcos_marathon_api_delete_app
+    - python_situational_awareness_network_find_fruit
+    - python_situational_awareness_network_gethostbyname
+    - python_situational_awareness_network_http_rest_api
+    - python_situational_awareness_network_port_scan
+    - python_situational_awareness_network_smb_mount
 - name: python-trollsploit
   description: Python trollsploit modules
   authors:
@@ -297,6 +814,11 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - python_trollsploit_osx_change_background
+    - python_trollsploit_osx_login_message
+    - python_trollsploit_osx_say
+    - python_trollsploit_osx_thunderstruck
 - name: empire-default
   description: 'The `empire-default` metapackage: a lean core of script module packs
     that ship in Empire''s default module bundle.'
@@ -454,12 +976,24 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_credentials_bofroast
+    - bof_credentials_credman
+    - bof_credentials_nanodump
+    - bof_credentials_static_syscalls_dump
+    - bof_credentials_tgtdelegation
   - name: 1.0.1
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-bof-credentials/releases/assets/766093935
     sha256: d49a941c1b152d8f9f0c595aacceefec6a51bc042e6564c2c5ce2d5a9dce0d38
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_credentials_bofroast
+    - bof_credentials_credman
+    - bof_credentials_nanodump
+    - bof_credentials_static_syscalls_dump
+    - bof_credentials_tgtdelegation
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
@@ -476,12 +1010,38 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_management_clipboard_window_inject
+    - bof_management_etw_patching
+    - bof_management_inject_amsi_bypass
+    - bof_management_inject_etw_bypass
+    - bof_management_patchit
+    - bof_management_spawn
+    - bof_management_spawnprocess
+    - bof_management_static_syscalls_apc_spawn
+    - bof_management_static_syscalls_inject
+    - bof_management_syscalls_shellcode_injection
+    - bof_management_unhook
+    - bof_situational_awareness_clipboard_window_inject_list
   - name: 1.0.1
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-bof-management/releases/assets/766094377
     sha256: 2fdc3580f2ad272eef0d64cf274ffe9e61d1c6e0a85799ef63980310b51b1755
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_management_clipboard_window_inject
+    - bof_management_etw_patching
+    - bof_management_inject_amsi_bypass
+    - bof_management_inject_etw_bypass
+    - bof_management_patchit
+    - bof_management_spawn
+    - bof_management_spawnprocess
+    - bof_management_static_syscalls_apc_spawn
+    - bof_management_static_syscalls_inject
+    - bof_management_syscalls_shellcode_injection
+    - bof_management_unhook
+    - bof_situational_awareness_clipboard_window_inject_list
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
@@ -498,12 +1058,46 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_credentials_lapsdump
+    - bof_credentials_sprayad
+    - bof_credentials_wdtoggle
+    - bof_lateral_movement_addmachineaccount
+    - bof_management_startwebclient
+    - bof_situational_awareness_domaininfo
+    - bof_situational_awareness_findmodule
+    - bof_situational_awareness_findprochandle
+    - bof_situational_awareness_psc
+    - bof_situational_awareness_psk
+    - bof_situational_awareness_psm
+    - bof_situational_awareness_psw
+    - bof_situational_awareness_psx
+    - bof_situational_awareness_reconad
+    - bof_situational_awareness_smbinfo
+    - bof_situational_awareness_winver
   - name: 1.0.1
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-bof-outflank/releases/assets/766095144
     sha256: f5b900fc1261d68c2783dcecb19b564c04f6f35a318bc813223a71fc9fd6cae2
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_credentials_lapsdump
+    - bof_credentials_sprayad
+    - bof_credentials_wdtoggle
+    - bof_lateral_movement_addmachineaccount
+    - bof_management_startwebclient
+    - bof_situational_awareness_domaininfo
+    - bof_situational_awareness_findmodule
+    - bof_situational_awareness_findprochandle
+    - bof_situational_awareness_psc
+    - bof_situational_awareness_psk
+    - bof_situational_awareness_psm
+    - bof_situational_awareness_psw
+    - bof_situational_awareness_psx
+    - bof_situational_awareness_reconad
+    - bof_situational_awareness_smbinfo
+    - bof_situational_awareness_winver
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
@@ -520,12 +1114,124 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_situational_awareness_adcs_enum
+    - bof_situational_awareness_adcs_enum_com
+    - bof_situational_awareness_adcs_enum_com2
+    - bof_situational_awareness_adv_audit_policies
+    - bof_situational_awareness_arp
+    - bof_situational_awareness_cacls
+    - bof_situational_awareness_driversigs
+    - bof_situational_awareness_enum_filter_driver
+    - bof_situational_awareness_enumlocalsessions
+    - bof_situational_awareness_env
+    - bof_situational_awareness_findloadedmodule
+    - bof_situational_awareness_get_password_policy
+    - bof_situational_awareness_ipconfig
+    - bof_situational_awareness_ldapsearch
+    - bof_situational_awareness_list_firewall_rules
+    - bof_situational_awareness_listdns
+    - bof_situational_awareness_listmods
+    - bof_situational_awareness_locale
+    - bof_situational_awareness_netgrouplist
+    - bof_situational_awareness_netgrouplistmembers
+    - bof_situational_awareness_netlocalgrouplist
+    - bof_situational_awareness_netlocalgrouplistmembers
+    - bof_situational_awareness_netloggedon
+    - bof_situational_awareness_netsession
+    - bof_situational_awareness_netshares
+    - bof_situational_awareness_netstat
+    - bof_situational_awareness_nettime
+    - bof_situational_awareness_netuptime
+    - bof_situational_awareness_netuse_add
+    - bof_situational_awareness_netuse_delete
+    - bof_situational_awareness_netuse_list
+    - bof_situational_awareness_netuser
+    - bof_situational_awareness_netuserenum
+    - bof_situational_awareness_netview
+    - bof_situational_awareness_nonpaged_ldapsearch
+    - bof_situational_awareness_notepad
+    - bof_situational_awareness_nslookup
+    - bof_situational_awareness_probe
+    - bof_situational_awareness_reg_query
+    - bof_situational_awareness_resources
+    - bof_situational_awareness_routeprint
+    - bof_situational_awareness_sc_enum
+    - bof_situational_awareness_sc_qc
+    - bof_situational_awareness_sc_qdescription
+    - bof_situational_awareness_sc_qfailure
+    - bof_situational_awareness_sc_qtriggerinfo
+    - bof_situational_awareness_sc_query
+    - bof_situational_awareness_schtasksenum
+    - bof_situational_awareness_schtasksquery
+    - bof_situational_awareness_tasklist
+    - bof_situational_awareness_uptime
+    - bof_situational_awareness_vssenum
+    - bof_situational_awareness_whoami
+    - bof_situational_awareness_windowlist
+    - bof_situational_awareness_wmi_query
   - name: 1.0.1
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-bof-trustedsec-sa/releases/assets/766099577
     sha256: 5703c7b76a0c10d339c73f9b5ce6a73e75e37ff10be9cb39c64a2c19605e5050
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_situational_awareness_adcs_enum
+    - bof_situational_awareness_adcs_enum_com
+    - bof_situational_awareness_adcs_enum_com2
+    - bof_situational_awareness_adv_audit_policies
+    - bof_situational_awareness_arp
+    - bof_situational_awareness_cacls
+    - bof_situational_awareness_driversigs
+    - bof_situational_awareness_enum_filter_driver
+    - bof_situational_awareness_enumlocalsessions
+    - bof_situational_awareness_env
+    - bof_situational_awareness_findloadedmodule
+    - bof_situational_awareness_get_password_policy
+    - bof_situational_awareness_ipconfig
+    - bof_situational_awareness_ldapsearch
+    - bof_situational_awareness_list_firewall_rules
+    - bof_situational_awareness_listdns
+    - bof_situational_awareness_listmods
+    - bof_situational_awareness_locale
+    - bof_situational_awareness_netgrouplist
+    - bof_situational_awareness_netgrouplistmembers
+    - bof_situational_awareness_netlocalgrouplist
+    - bof_situational_awareness_netlocalgrouplistmembers
+    - bof_situational_awareness_netloggedon
+    - bof_situational_awareness_netsession
+    - bof_situational_awareness_netshares
+    - bof_situational_awareness_netstat
+    - bof_situational_awareness_nettime
+    - bof_situational_awareness_netuptime
+    - bof_situational_awareness_netuse_add
+    - bof_situational_awareness_netuse_delete
+    - bof_situational_awareness_netuse_list
+    - bof_situational_awareness_netuser
+    - bof_situational_awareness_netuserenum
+    - bof_situational_awareness_netview
+    - bof_situational_awareness_nonpaged_ldapsearch
+    - bof_situational_awareness_notepad
+    - bof_situational_awareness_nslookup
+    - bof_situational_awareness_probe
+    - bof_situational_awareness_reg_query
+    - bof_situational_awareness_resources
+    - bof_situational_awareness_routeprint
+    - bof_situational_awareness_sc_enum
+    - bof_situational_awareness_sc_qc
+    - bof_situational_awareness_sc_qdescription
+    - bof_situational_awareness_sc_qfailure
+    - bof_situational_awareness_sc_qtriggerinfo
+    - bof_situational_awareness_sc_query
+    - bof_situational_awareness_schtasksenum
+    - bof_situational_awareness_schtasksquery
+    - bof_situational_awareness_tasklist
+    - bof_situational_awareness_uptime
+    - bof_situational_awareness_vssenum
+    - bof_situational_awareness_whoami
+    - bof_situational_awareness_windowlist
+    - bof_situational_awareness_wmi_query
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
@@ -535,6 +1241,62 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_situational_awareness_adcs_enum
+    - bof_situational_awareness_adcs_enum_com
+    - bof_situational_awareness_adcs_enum_com2
+    - bof_situational_awareness_adv_audit_policies
+    - bof_situational_awareness_arp
+    - bof_situational_awareness_cacls
+    - bof_situational_awareness_driversigs
+    - bof_situational_awareness_enum_filter_driver
+    - bof_situational_awareness_enumlocalsessions
+    - bof_situational_awareness_env
+    - bof_situational_awareness_findloadedmodule
+    - bof_situational_awareness_get_password_policy
+    - bof_situational_awareness_ipconfig
+    - bof_situational_awareness_ldapsearch
+    - bof_situational_awareness_list_firewall_rules
+    - bof_situational_awareness_listdns
+    - bof_situational_awareness_listmods
+    - bof_situational_awareness_locale
+    - bof_situational_awareness_netgrouplist
+    - bof_situational_awareness_netgrouplistmembers
+    - bof_situational_awareness_netlocalgrouplist
+    - bof_situational_awareness_netlocalgrouplistmembers
+    - bof_situational_awareness_netloggedon
+    - bof_situational_awareness_netsession
+    - bof_situational_awareness_netshares
+    - bof_situational_awareness_netstat
+    - bof_situational_awareness_nettime
+    - bof_situational_awareness_netuptime
+    - bof_situational_awareness_netuse_add
+    - bof_situational_awareness_netuse_delete
+    - bof_situational_awareness_netuse_list
+    - bof_situational_awareness_netuser
+    - bof_situational_awareness_netuserenum
+    - bof_situational_awareness_netview
+    - bof_situational_awareness_nonpaged_ldapsearch
+    - bof_situational_awareness_notepad
+    - bof_situational_awareness_nslookup
+    - bof_situational_awareness_probe
+    - bof_situational_awareness_reg_query
+    - bof_situational_awareness_resources
+    - bof_situational_awareness_routeprint
+    - bof_situational_awareness_sc_enum
+    - bof_situational_awareness_sc_qc
+    - bof_situational_awareness_sc_qdescription
+    - bof_situational_awareness_sc_qfailure
+    - bof_situational_awareness_sc_qtriggerinfo
+    - bof_situational_awareness_sc_query
+    - bof_situational_awareness_schtasksenum
+    - bof_situational_awareness_schtasksquery
+    - bof_situational_awareness_tasklist
+    - bof_situational_awareness_uptime
+    - bof_situational_awareness_vssenum
+    - bof_situational_awareness_whoami
+    - bof_situational_awareness_windowlist
+    - bof_situational_awareness_wmi_query
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
@@ -551,18 +1313,66 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_code_execution_assembly
+    - csharp_code_execution_assemblyreflect
+    - csharp_code_execution_runcoff
+    - csharp_code_execution_shellcode
+    - csharp_management_patchetw
+    - csharp_management_patchlessamsi
+    - csharp_management_processinjection
+    - csharp_management_spawn
+    - csharp_management_stratumminer
+    - csharp_management_threadlessinject
+    - csharp_management_vnc
+    - csharp_situational_awareness_moriarty
+    - csharp_situational_awareness_sharphound
+    - csharp_situational_awareness_sharpsc
+    - csharp_situational_awareness_sharpwmi
   - name: 1.1.0
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-core/releases/assets/766039807
     sha256: 0e4f7c92806f8f52bd2b8f3cd96de05d9316b63979b54912515dbee790fda1df
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_code_execution_assembly
+    - csharp_code_execution_assemblyreflect
+    - csharp_code_execution_runcoff
+    - csharp_code_execution_shellcode
+    - csharp_management_patchetw
+    - csharp_management_patchlessamsi
+    - csharp_management_processinjection
+    - csharp_management_spawn
+    - csharp_management_stratumminer
+    - csharp_management_threadlessinject
+    - csharp_management_vnc
+    - csharp_situational_awareness_moriarty
+    - csharp_situational_awareness_sharphound
+    - csharp_situational_awareness_sharpsc
+    - csharp_situational_awareness_sharpwmi
   - name: 1.1.1
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-core/releases/assets/768046244
     sha256: 918d313748d5b799f58b7ace96d857fa9cbd5089c693ae8fa549a4da1041848c
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_code_execution_assembly
+    - csharp_code_execution_assemblyreflect
+    - csharp_code_execution_runcoff
+    - csharp_code_execution_shellcode
+    - csharp_management_patchetw
+    - csharp_management_patchlessamsi
+    - csharp_management_processinjection
+    - csharp_management_spawn
+    - csharp_management_stratumminer
+    - csharp_management_threadlessinject
+    - csharp_management_vnc
+    - csharp_situational_awareness_moriarty
+    - csharp_situational_awareness_sharphound
+    - csharp_situational_awareness_sharpsc
+    - csharp_situational_awareness_sharpwmi
 - name: csharp-ghostpack
   description: GhostPack C# tools (SpecterOps)
   authors:
@@ -576,12 +1386,26 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_credentials_certify
+    - csharp_credentials_rubeus
+    - csharp_credentials_sharpdpapi
+    - csharp_credentials_sharpdump
+    - csharp_situational_awareness_seatbelt
+    - csharp_situational_awareness_sharpup
   - name: 1.0.1
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-ghostpack/releases/assets/768023681
     sha256: b2d2d7cd54302bc7927de626efd6126ee92ff4e5c8cbf47cc357a3f611380a20
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_credentials_certify
+    - csharp_credentials_rubeus
+    - csharp_credentials_sharpdpapi
+    - csharp_credentials_sharpdump
+    - csharp_situational_awareness_seatbelt
+    - csharp_situational_awareness_sharpup
 - name: csharp-sharpsploit
   description: SharpSploit C# modules (cobbr/SharpSploit)
   authors:
@@ -595,12 +1419,80 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_code_execution_sharpsploit_powershell
+    - csharp_code_execution_sharpsploit_shell
+    - csharp_code_execution_sharpsploit_shellcmd
+    - csharp_code_execution_sharpsploit_shellcmdrunas
+    - csharp_code_execution_sharpsploit_shellrunas
+    - csharp_credentials_sharpsploit_impersonateprocess
+    - csharp_credentials_sharpsploit_impersonateuser
+    - csharp_credentials_sharpsploit_kerberoast
+    - csharp_credentials_sharpsploit_maketoken
+    - csharp_credentials_sharpsploit_reverttoself
+    - csharp_management_sharpsploit_bypassamsi
+    - csharp_management_sharpsploit_createprocesswithtoken
+    - csharp_management_sharpsploit_setregistrykey
+    - csharp_management_sharpsploit_setremoteregistrykey
+    - csharp_persistence_sharpsploit_persistautorun
+    - csharp_persistence_sharpsploit_persistcomhijack
+    - csharp_persistence_sharpsploit_persiststartup
+    - csharp_persistence_sharpsploit_persistwmi
+    - csharp_privesc_sharpsploit_getsystem
+    - csharp_privesc_sharpsploit_privexchange
+    - csharp_situational_awareness_sharpsploit_getdomaincomputer
+    - csharp_situational_awareness_sharpsploit_getdomaingroup
+    - csharp_situational_awareness_sharpsploit_getdomainuser
+    - csharp_situational_awareness_sharpsploit_getnetlocalgroup
+    - csharp_situational_awareness_sharpsploit_getnetlocalgroupmember
+    - csharp_situational_awareness_sharpsploit_getnetloggedonuser
+    - csharp_situational_awareness_sharpsploit_getnetsession
+    - csharp_situational_awareness_sharpsploit_getregistrykey
+    - csharp_situational_awareness_sharpsploit_getremoteregistrykey
+    - csharp_situational_awareness_sharpsploit_keylogger
+    - csharp_situational_awareness_sharpsploit_listdirectory
+    - csharp_situational_awareness_sharpsploit_portscan
+    - csharp_situational_awareness_sharpsploit_processlist
   - name: 1.0.1
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-sharpsploit/releases/assets/768023262
     sha256: c7e4f4b51ff268679889be361d7fae1457c59cfd0a5b98cb6f16b26aeef4981a
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_code_execution_sharpsploit_powershell
+    - csharp_code_execution_sharpsploit_shell
+    - csharp_code_execution_sharpsploit_shellcmd
+    - csharp_code_execution_sharpsploit_shellcmdrunas
+    - csharp_code_execution_sharpsploit_shellrunas
+    - csharp_credentials_sharpsploit_impersonateprocess
+    - csharp_credentials_sharpsploit_impersonateuser
+    - csharp_credentials_sharpsploit_kerberoast
+    - csharp_credentials_sharpsploit_maketoken
+    - csharp_credentials_sharpsploit_reverttoself
+    - csharp_management_sharpsploit_bypassamsi
+    - csharp_management_sharpsploit_createprocesswithtoken
+    - csharp_management_sharpsploit_setregistrykey
+    - csharp_management_sharpsploit_setremoteregistrykey
+    - csharp_persistence_sharpsploit_persistautorun
+    - csharp_persistence_sharpsploit_persistcomhijack
+    - csharp_persistence_sharpsploit_persiststartup
+    - csharp_persistence_sharpsploit_persistwmi
+    - csharp_privesc_sharpsploit_getsystem
+    - csharp_privesc_sharpsploit_privexchange
+    - csharp_situational_awareness_sharpsploit_getdomaincomputer
+    - csharp_situational_awareness_sharpsploit_getdomaingroup
+    - csharp_situational_awareness_sharpsploit_getdomainuser
+    - csharp_situational_awareness_sharpsploit_getnetlocalgroup
+    - csharp_situational_awareness_sharpsploit_getnetlocalgroupmember
+    - csharp_situational_awareness_sharpsploit_getnetloggedonuser
+    - csharp_situational_awareness_sharpsploit_getnetsession
+    - csharp_situational_awareness_sharpsploit_getregistrykey
+    - csharp_situational_awareness_sharpsploit_getremoteregistrykey
+    - csharp_situational_awareness_sharpsploit_keylogger
+    - csharp_situational_awareness_sharpsploit_listdirectory
+    - csharp_situational_awareness_sharpsploit_portscan
+    - csharp_situational_awareness_sharpsploit_processlist
 - name: bof-yaxser
   description: Yaxser BOF modules (CobaltStrike-BOF)
   authors:
@@ -614,6 +1506,9 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_lateral_movement_dcom_shellwindows
+    - bof_persistence_wmi_event_subscription
 - name: bof-trustedsec-remote-ops
   description: TrustedSec Remote Operations BOFs
   authors:
@@ -627,6 +1522,47 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_credentials_ask_mfa
+    - bof_credentials_chromekey
+    - bof_credentials_get_azure_token
+    - bof_credentials_global_unprotect
+    - bof_credentials_lastpass
+    - bof_credentials_office_tokens
+    - bof_credentials_procdump
+    - bof_credentials_slack_cookie
+    - bof_credentials_slackkey
+    - bof_lateral_movement_shspawnas
+    - bof_management_adduser
+    - bof_management_addusertogroup
+    - bof_management_disableuser
+    - bof_management_enableuser
+    - bof_management_get_priv
+    - bof_management_processdestroy
+    - bof_management_processlisthandles
+    - bof_management_reg_delete
+    - bof_management_reg_save
+    - bof_management_reg_set
+    - bof_management_sc_config
+    - bof_management_sc_create
+    - bof_management_sc_delete
+    - bof_management_sc_description
+    - bof_management_sc_failure
+    - bof_management_sc_start
+    - bof_management_sc_stop
+    - bof_management_schtasksdelete
+    - bof_management_schtasksrun
+    - bof_management_schtasksstop
+    - bof_management_setuserpass
+    - bof_management_shutdown
+    - bof_management_stayawake
+    - bof_management_suspendresume
+    - bof_management_unexpireuser
+    - bof_persistence_ghost_task
+    - bof_persistence_schtaskscreate
+    - bof_privesc_adcs_request
+    - bof_privesc_adcs_request_on_behalf
+    - bof_privesc_make_token_cert
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
@@ -643,6 +1579,8 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_management_sharpblock
 - name: bof-poolparty
   description: PoolParty thread-pool BOFs (SafeBreach Labs)
   authors:
@@ -656,6 +1594,15 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_management_poolparty_v1
+    - bof_management_poolparty_v2
+    - bof_management_poolparty_v3
+    - bof_management_poolparty_v4
+    - bof_management_poolparty_v5
+    - bof_management_poolparty_v6
+    - bof_management_poolparty_v7
+    - bof_management_poolparty_v8
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
@@ -672,6 +1619,11 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_management_desertnut
+    - csharp_management_swampthing
+    - csharp_management_urbanbishop
+    - csharp_management_windfarmdynamite
 - name: csharp-collection
   description: C# collection modules
   authors:
@@ -685,6 +1637,11 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_collection_searchoutlook
+    - csharp_collection_stickynotesextract
+    - csharp_credentials_sharpcookiemonster
+    - csharp_credentials_thunderfox
 - name: csharp-credentials
   description: C# credential access modules
   authors:
@@ -698,6 +1655,12 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_credentials_adfsdump
+    - csharp_credentials_krbrelayup
+    - csharp_credentials_sharplaps
+    - csharp_credentials_sharpsecdump
+    - csharp_privesc_krbrelayup
 - name: csharp-persistence
   description: C# persistence modules
   authors:
@@ -711,6 +1674,11 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_persistence_sharpdoor
+    - csharp_persistence_sharpersist
+    - csharp_persistence_sharpstay
+    - csharp_persistence_sharpsuccessor
 - name: csharp-lateral
   description: C# lateral movement modules
   authors:
@@ -724,6 +1692,12 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - csharp_lateral_movement_sharpmapexec
+    - csharp_lateral_movement_sharpsqlpwn
+    - csharp_lateral_movement_sharpsvc
+    - csharp_lateral_movement_sqlrecon
+    - csharp_lateral_movement_whisker
 - name: bof-espressocake
   description: EspressoCake BOF modules
   authors:
@@ -737,6 +1711,13 @@ plugins:
     plugin_api: 1
     contents:
     - modules
+    modules:
+    - bof_collection_screenshotbof
+    - bof_management_defender_exclusions_creator_bof
+    - bof_privesc_toggle_token_privileges_bof
+    - bof_situational_awareness_cidentifyservicedependencies_bof
+    - bof_situational_awareness_defender_exclusions_bof
+    - bof_situational_awareness_readremoteprocesscommandline_bof
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
