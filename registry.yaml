@@ -1516,6 +1516,28 @@ plugins:
     - csharp_situational_awareness_sharphound
     - csharp_situational_awareness_sharpsc
     - csharp_situational_awareness_sharpwmi
+  - name: 1.2.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-csharp-core/releases/assets/785346796
+    sha256: 2f6167b718c56a380ffa1dff121383e220595aa1f43601bb260f2af8192dfbe3
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - csharp_code_execution_assembly
+    - csharp_code_execution_assemblyreflect
+    - csharp_code_execution_runcoff
+    - csharp_code_execution_shellcode
+    - csharp_management_patchetw
+    - csharp_management_patchlessamsi
+    - csharp_management_processinjection
+    - csharp_management_spawn
+    - csharp_management_stratumminer
+    - csharp_management_threadlessinject
+    - csharp_management_vnc
+    - csharp_situational_awareness_moriarty
+    - csharp_situational_awareness_sharphound
+    - csharp_situational_awareness_sharpsc
+    - csharp_situational_awareness_sharpwmi
 - name: csharp-ghostpack
   description: GhostPack C# tools (SpecterOps)
   authors:
