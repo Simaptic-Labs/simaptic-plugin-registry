@@ -1923,3 +1923,16 @@ plugins:
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
+- name: agent-c
+  description: Empire C agent (cpire) and its multi/c_exe stager
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-agent-c/releases/assets/788299949
+    sha256: ec111d683d821dc0cdcbd433014cedbe40b01a594442e19af86529d2935be8a6
+    plugin_api: 1
+    contents:
+    - main
