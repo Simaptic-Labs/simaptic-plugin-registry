@@ -2,6 +2,8 @@ schema_version: 2
 plugins:
 - name: powershell-code-execution
   description: PowerShell code execution modules
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -41,6 +43,8 @@ plugins:
     - powershell_code_execution_thread_execution_hijack
 - name: powershell-credentials
   description: PowerShell credential modules (non-mimikatz)
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -96,6 +100,8 @@ plugins:
     - powershell_credentials_veeamgetcreds
 - name: powershell-exfiltration
   description: PowerShell exfiltration modules
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -115,6 +121,8 @@ plugins:
     - powershell_exfiltration_psransom
 - name: powershell-exploitation
   description: PowerShell exploitation modules
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -144,6 +152,8 @@ plugins:
     - powershell_exploitation_invoke_spoolsample
 - name: powershell-lateral-movement
   description: PowerShell lateral movement modules
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -193,6 +203,8 @@ plugins:
     - powershell_lateral_movement_new_gpo_immediate_task
 - name: powershell-management
   description: PowerShell management modules
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -308,6 +320,8 @@ plugins:
     - powershell_management_zipfolder
 - name: powershell-mimikatz
   description: Mimikatz credential modules (Benjamin Delpy)
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -339,6 +353,8 @@ plugins:
     - powershell_credentials_mimikatz_trust_keys
 - name: powershell-persistence
   description: PowerShell persistence modules
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -380,6 +396,8 @@ plugins:
     - powershell_persistence_userland_schtasks
 - name: powershell-powerup
   description: PowerUp privilege escalation modules (Will Schroeder)
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -402,6 +420,8 @@ plugins:
     - powershell_situational_awareness_host_powerup_find_dllhijack
 - name: powershell-powerview
   description: PowerView AD enumeration modules (Will Schroeder)
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -450,6 +470,8 @@ plugins:
     - powershell_situational_awareness_network_powerview_user_hunter
 - name: powershell-privesc
   description: PowerShell privilege escalation modules (non-PowerUp)
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -483,6 +505,8 @@ plugins:
     - powershell_privesc_zerologon
 - name: powershell-situational-awareness
   description: PowerShell situational awareness modules
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -640,6 +664,8 @@ plugins:
     - powershell_situational_awareness_network_wifi_discovery
 - name: powershell-trollsploit
   description: PowerShell trollsploit modules
+  kind: pack
+  language: powershell
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -664,6 +690,8 @@ plugins:
     - powershell_trollsploit_wlmdr
 - name: python-collection
   description: Python collection modules
+  kind: pack
+  language: python
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -704,6 +732,8 @@ plugins:
     - python_collection_windows_ticketdumper
 - name: python-credentials
   description: Python credential modules
+  kind: pack
+  language: python
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -722,6 +752,8 @@ plugins:
     - python_credentials_steal_browser_cookies
 - name: python-lateral-movement
   description: Python lateral movement and exploit modules
+  kind: pack
+  language: python
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -739,6 +771,8 @@ plugins:
     - python_lateral_movement_multi_ssh_launcher
 - name: python-management
   description: Python management and code execution modules
+  kind: pack
+  language: python
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -764,6 +798,8 @@ plugins:
     - python_management_osx_shellcodeinject64
 - name: python-persistence
   description: Python persistence modules
+  kind: pack
+  language: python
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -788,6 +824,8 @@ plugins:
     - python_persistence_python_startup_hook
 - name: python-privesc
   description: Python privilege escalation modules
+  kind: pack
+  language: python
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -811,6 +849,8 @@ plugins:
     - python_privesc_windows_get_gpppasswords
 - name: python-situational-awareness
   description: Python situational awareness and discovery modules
+  kind: pack
+  language: python
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -896,6 +936,8 @@ plugins:
     - python_situational_awareness_network_smb_mount
 - name: python-trollsploit
   description: Python trollsploit modules
+  kind: pack
+  language: python
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -915,6 +957,7 @@ plugins:
 - name: empire-default
   description: 'The `empire-default` metapackage: a lean core of script module packs
     that ship in Empire''s default module bundle.'
+  kind: bundle
   authors:
   - name: BC Security
     handle: BC-SECURITY
@@ -1133,6 +1176,8 @@ plugins:
       version: ==1.0.1
 - name: bof-credentials
   description: BOF credential modules (community)
+  kind: pack
+  language: bof
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1167,6 +1212,8 @@ plugins:
       version: '>=1.1.0'
 - name: bof-management
   description: BOF management modules (community)
+  kind: pack
+  language: bof
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1215,6 +1262,8 @@ plugins:
       version: '>=1.1.0'
 - name: bof-outflank
   description: Outflank BOF modules (Cornelis de Plaa)
+  kind: pack
+  language: bof
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1271,6 +1320,8 @@ plugins:
       version: '>=1.1.0'
 - name: bof-trustedsec-sa
   description: TrustedSec situational awareness BOFs
+  kind: pack
+  language: bof
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1470,6 +1521,8 @@ plugins:
       version: '>=1.1.0'
 - name: csharp-core
   description: BC Security C# modules
+  kind: pack
+  language: csharp
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1565,6 +1618,8 @@ plugins:
     - csharp_situational_awareness_sharpwmi
 - name: csharp-ghostpack
   description: GhostPack C# tools (SpecterOps)
+  kind: pack
+  language: csharp
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1598,6 +1653,8 @@ plugins:
     - csharp_situational_awareness_sharpup
 - name: csharp-sharpsploit
   description: SharpSploit C# modules (cobbr/SharpSploit)
+  kind: pack
+  language: csharp
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1685,6 +1742,8 @@ plugins:
     - csharp_situational_awareness_sharpsploit_processlist
 - name: bof-yaxser
   description: Yaxser BOF modules (CobaltStrike-BOF)
+  kind: pack
+  language: bof
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1713,6 +1772,8 @@ plugins:
     - bof_persistence_wmi_event_subscription
 - name: bof-trustedsec-remote-ops
   description: TrustedSec Remote Operations BOFs
+  kind: pack
+  language: bof
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1770,6 +1831,8 @@ plugins:
       version: '>=1.1.0'
 - name: csharp-ccob
   description: CCob C# modules
+  kind: pack
+  language: csharp
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1785,6 +1848,8 @@ plugins:
     - csharp_management_sharpblock
 - name: bof-poolparty
   description: PoolParty thread-pool BOFs (SafeBreach Labs)
+  kind: pack
+  language: bof
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1810,6 +1875,8 @@ plugins:
       version: '>=1.1.0'
 - name: csharp-sharp-suite
   description: FuzzySecurity Sharp-Suite C# modules
+  kind: pack
+  language: csharp
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1828,6 +1895,8 @@ plugins:
     - csharp_management_windfarmdynamite
 - name: csharp-collection
   description: C# collection modules
+  kind: pack
+  language: csharp
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1846,6 +1915,8 @@ plugins:
     - csharp_credentials_thunderfox
 - name: csharp-credentials
   description: C# credential access modules
+  kind: pack
+  language: csharp
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1865,6 +1936,8 @@ plugins:
     - csharp_privesc_krbrelayup
 - name: csharp-persistence
   description: C# persistence modules
+  kind: pack
+  language: csharp
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1883,6 +1956,8 @@ plugins:
     - csharp_persistence_sharpsuccessor
 - name: csharp-lateral
   description: C# lateral movement modules
+  kind: pack
+  language: csharp
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1902,6 +1977,8 @@ plugins:
     - csharp_lateral_movement_whisker
 - name: bof-espressocake
   description: EspressoCake BOF modules
+  kind: pack
+  language: bof
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
@@ -1925,6 +2002,8 @@ plugins:
       version: '>=1.1.0'
 - name: agent-c
   description: Empire C agent (cpire) and its multi/c_exe stager
+  kind: agent
+  language: c
   authors:
   - handle: '@BCSecurity'
     link: https://bc-security.org
