@@ -98,6 +98,32 @@ plugins:
     - powershell_credentials_usbkeylogger
     - powershell_credentials_vault_credential
     - powershell_credentials_veeamgetcreds
+  - name: 1.1.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-credentials/releases/assets/832682830
+    sha256: 502f816d32ed97390a9a1336fee9fd42909f55b9174f7e7b7028f019fb3de022
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_credentials_aadconnect_creds
+    - powershell_credentials_azure_token_cache
+    - powershell_credentials_cached_domain_creds
+    - powershell_credentials_credential_injection
+    - powershell_credentials_domainpasswordspray
+    - powershell_credentials_enum_cred_store
+    - powershell_credentials_get_lapspasswords
+    - powershell_credentials_invoke_internal_monologue
+    - powershell_credentials_invoke_kerberoast
+    - powershell_credentials_invoke_ntlmextract
+    - powershell_credentials_invoke_vssextract
+    - powershell_credentials_keylogger
+    - powershell_credentials_powerdump
+    - powershell_credentials_sessiongopher
+    - powershell_credentials_sharpsecdump
+    - powershell_credentials_tokens
+    - powershell_credentials_usbkeylogger
+    - powershell_credentials_vault_credential
+    - powershell_credentials_veeamgetcreds
 - name: powershell-exfiltration
   description: PowerShell exfiltration modules
   kind: pack
