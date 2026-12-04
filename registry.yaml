@@ -1210,6 +1210,23 @@ plugins:
     dependencies:
     - name: csharp-core
       version: '>=1.1.0'
+  - name: 1.1.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-bof-credentials/releases/assets/829725783
+    sha256: 5732752f745b43346155dc4246e2a99b75bf872866bbaf5a04d2603169b89346
+    plugin_api: 1
+    contents:
+    - modules
+    dependencies:
+    - name: csharp-core
+      version: '>=1.1.0'
+    modules:
+    - bof_credentials_adsyncdump
+    - bof_credentials_bofroast
+    - bof_credentials_credman
+    - bof_credentials_entra_prt
+    - bof_credentials_nanodump
+    - bof_credentials_static_syscalls_dump
+    - bof_credentials_tgtdelegation
 - name: bof-management
   description: BOF management modules (community)
   kind: pack
