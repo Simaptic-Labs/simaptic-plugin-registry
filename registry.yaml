@@ -498,6 +498,21 @@ plugins:
     - powershell_privesc_powerup_write_dllhijacker
     - powershell_situational_awareness_host_powerup_allchecks
     - powershell_situational_awareness_host_powerup_find_dllhijack
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-powerup/releases/assets/841705943
+    sha256: da7c30756123f868a00eabfed8e82fb1620fc6b424914126e7db90f8ec302902
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_privesc_powerup_service_exe_restore
+    - powershell_privesc_powerup_service_exe_stager
+    - powershell_privesc_powerup_service_exe_useradd
+    - powershell_privesc_powerup_service_stager
+    - powershell_privesc_powerup_service_useradd
+    - powershell_privesc_powerup_write_dllhijacker
+    - powershell_situational_awareness_host_powerup_allchecks
+    - powershell_situational_awareness_host_powerup_find_dllhijack
 - name: powershell-powerview
   description: PowerView AD enumeration modules (Will Schroeder)
   kind: pack
