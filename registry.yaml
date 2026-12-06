@@ -2361,3 +2361,9 @@ plugins:
     plugin_api: 1
     contents:
     - main
+  - name: 2.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-agent-c/releases/assets/842451634
+    sha256: e92fc185b9b9e0a96978fd3cdf5518616adc48ed3553962fff4bbbc2872cfda9
+    plugin_api: 1
+    contents:
+    - main
