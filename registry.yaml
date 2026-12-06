@@ -41,6 +41,38 @@ plugins:
     - powershell_code_execution_invoke_signed_script
     - powershell_code_execution_invoke_ssharp
     - powershell_code_execution_thread_execution_hijack
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-code-execution/releases/assets/841707071
+    sha256: 8e5dbf9ce204cea6e23a605dfb1d3e67e643142e434cfb932a5796838841648d
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_code_execution_compile_after_delivery
+    - powershell_code_execution_invoke_bits_transfer
+    - powershell_code_execution_invoke_boolang
+    - powershell_code_execution_invoke_chm
+    - powershell_code_execution_invoke_clearscript
+    - powershell_code_execution_invoke_cmstp
+    - powershell_code_execution_invoke_dllinjection
+    - powershell_code_execution_invoke_indirect_execution
+    - powershell_code_execution_invoke_installutil
+    - powershell_code_execution_invoke_ironpython
+    - powershell_code_execution_invoke_ironpython3
+    - powershell_code_execution_invoke_jsc
+    - powershell_code_execution_invoke_mshta
+    - powershell_code_execution_invoke_msiexec
+    - powershell_code_execution_invoke_ntsd
+    - powershell_code_execution_invoke_reflectivepeinjection
+    - powershell_code_execution_invoke_regasm
+    - powershell_code_execution_invoke_regsvr32
+    - powershell_code_execution_invoke_rundll32
+    - powershell_code_execution_invoke_script
+    - powershell_code_execution_invoke_shellcode
+    - powershell_code_execution_invoke_shellcodemsil
+    - powershell_code_execution_invoke_signed_script
+    - powershell_code_execution_invoke_ssharp
+    - powershell_code_execution_thread_execution_hijack
 - name: powershell-credentials
   description: PowerShell credential modules (non-mimikatz)
   kind: pack
@@ -344,6 +376,60 @@ plugins:
     - powershell_management_vnc
     - powershell_management_wdigest_downgrade
     - powershell_management_zipfolder
+  - name: 1.0.2
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-management/releases/assets/841705008
+    sha256: 966ab36a034e0d4ea8d421dae728c774385638b0b328b238312073020e2866ef
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_collection_stage_local_data
+    - powershell_management_base64_encode_file
+    - powershell_management_clear_command_history
+    - powershell_management_disable_firewall
+    - powershell_management_disable_rdp
+    - powershell_management_downgrade_account
+    - powershell_management_enable_multi_rdp
+    - powershell_management_enable_rdp
+    - powershell_management_fsutil_indicator_removal
+    - powershell_management_get_domain_sid
+    - powershell_management_hide_artifacts
+    - powershell_management_honeyhash
+    - powershell_management_impair_history_logging
+    - powershell_management_install_root_certificate
+    - powershell_management_invoke_bypass
+    - powershell_management_invoke_downloadfile
+    - powershell_management_invoke_sharpchisel
+    - powershell_management_invoke_socksproxy
+    - powershell_management_lock
+    - powershell_management_logoff
+    - powershell_management_mailraider_disable_security
+    - powershell_management_mailraider_get_emailitems
+    - powershell_management_mailraider_get_subfolders
+    - powershell_management_mailraider_mail_search
+    - powershell_management_mailraider_search_gal
+    - powershell_management_mailraider_send_mail
+    - powershell_management_mailraider_view_email
+    - powershell_management_masquerade_file
+    - powershell_management_masquerade_location
+    - powershell_management_phant0m
+    - powershell_management_powercat
+    - powershell_management_psinject
+    - powershell_management_reflective_inject
+    - powershell_management_remove_network_shares
+    - powershell_management_rename_system_utilities
+    - powershell_management_restart
+    - powershell_management_runas
+    - powershell_management_shinject
+    - powershell_management_sid_to_user
+    - powershell_management_spawn
+    - powershell_management_spawnas
+    - powershell_management_start_processasuser
+    - powershell_management_timestomp
+    - powershell_management_user_to_sid
+    - powershell_management_vnc
+    - powershell_management_wdigest_downgrade
+    - powershell_management_zipfolder
 - name: powershell-mimikatz
   description: Mimikatz credential modules (Benjamin Delpy)
   kind: pack
@@ -466,6 +552,21 @@ plugins:
   - name: 1.0.0
     tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-powerup/releases/assets/757253133
     sha256: 9b80364deb50c11a233b3ccde13770b495b6790d71b39f1d7780fbb994c2dc72
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_privesc_powerup_service_exe_restore
+    - powershell_privesc_powerup_service_exe_stager
+    - powershell_privesc_powerup_service_exe_useradd
+    - powershell_privesc_powerup_service_stager
+    - powershell_privesc_powerup_service_useradd
+    - powershell_privesc_powerup_write_dllhijacker
+    - powershell_situational_awareness_host_powerup_allchecks
+    - powershell_situational_awareness_host_powerup_find_dllhijack
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-powershell-powerup/releases/assets/841705943
+    sha256: da7c30756123f868a00eabfed8e82fb1620fc6b424914126e7db90f8ec302902
     plugin_api: 1
     contents:
     - modules
@@ -1245,6 +1346,31 @@ plugins:
       version: ==1.1.0
     - name: powershell-management
       version: ==1.0.1
+    - name: python-situational-awareness
+      version: ==1.0.1
+    - name: python-credentials
+      version: ==1.0.0
+    - name: python-management
+      version: ==1.0.0
+    - name: bof-trustedsec-sa
+      version: ==1.1.0
+    - name: csharp-core
+      version: ==1.2.0
+    - name: csharp-ghostpack
+      version: ==1.0.1
+    - name: csharp-sharpsploit
+      version: ==1.0.1
+  - name: 1.7.1
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-default/releases/assets/841715002
+    sha256: 35288f0ecc893e9a9f2a549bf6e9bc459c197ed84aa3da11abc43a31dd0f999c
+    plugin_api: 1
+    dependencies:
+    - name: powershell-situational-awareness
+      version: ==1.0.1
+    - name: powershell-credentials
+      version: ==1.1.0
+    - name: powershell-management
+      version: ==1.0.2
     - name: python-situational-awareness
       version: ==1.0.1
     - name: python-credentials
