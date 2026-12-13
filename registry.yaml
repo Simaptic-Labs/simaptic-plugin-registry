@@ -2373,3 +2373,16 @@ plugins:
     plugin_api: 1
     contents:
     - main
+- name: tool-nmap
+  description: Run nmap on the server through an agent's SOCKS proxy (TCP only).
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-tool-nmap/releases/assets/872381288
+    sha256: d01ce686b1787d4e3ffc13d868d72fc9b562642e00499fe2355645a23a51df38
+    plugin_api: 1
+    contents:
+    - main
