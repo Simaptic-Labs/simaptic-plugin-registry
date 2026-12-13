@@ -2373,3 +2373,16 @@ plugins:
     plugin_api: 1
     contents:
     - main
+- name: tool-netexec
+  description: Run NetExec on the server through an agent's SOCKS proxy; ingest creds.
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-tool-netexec/releases/assets/872381760
+    sha256: 5d8ce0dd971f48d9a0b5a0da0069a899cddb5ee37d4635ac996227523b214508
+    plugin_api: 1
+    contents:
+    - main
