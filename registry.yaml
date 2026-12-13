@@ -2373,3 +2373,33 @@ plugins:
     plugin_api: 1
     contents:
     - main
+- name: tool-nmap
+  description: Run nmap on the Empire server through an agent's SOCKS proxy (TCP only).
+  kind: plugin
+  language: python
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-tool-nmap/releases/assets/872381288
+    sha256: d01ce686b1787d4e3ffc13d868d72fc9b562642e00499fe2355645a23a51df38
+    plugin_api: 1
+    contents:
+    - main
+- name: tool-netexec
+  description: Run NetExec on the Empire server through an agent's SOCKS proxy; ingest creds.
+  kind: plugin
+  language: python
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-tool-netexec/releases/assets/872381760
+    sha256: 5d8ce0dd971f48d9a0b5a0da0069a899cddb5ee37d4635ac996227523b214508
+    plugin_api: 1
+    contents:
+    - main
