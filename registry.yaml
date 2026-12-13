@@ -2410,3 +2410,9 @@ plugins:
     plugin_api: 1
     contents:
     - main
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-tool-netexec/releases/assets/872639029
+    sha256: 27a9d42d8cf3022708a1ef7de4d50de27b945cf7c7e8cfe75d68632b26db81c0
+    plugin_api: 1
+    contents:
+    - main
