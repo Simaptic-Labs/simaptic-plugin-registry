@@ -2388,8 +2388,15 @@ plugins:
     plugin_api: 1
     contents:
     - main
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/BC-SECURITY/empire-pack-tool-nmap/releases/assets/872638416
+    sha256: c7887c0b510bf49e30d44733d9d5fab69e3c3d9e17232a6c84f7663558d4cf74
+    plugin_api: 1
+    contents:
+    - main
 - name: tool-netexec
-  description: Run NetExec on the Empire server through an agent's SOCKS proxy; ingest creds.
+  description: Run NetExec on the Empire server through an agent's SOCKS proxy; ingest
+    creds.
   kind: plugin
   language: python
   authors:
