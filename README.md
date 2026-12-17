@@ -23,7 +23,7 @@ Example:
       get started with plugin development.
     versions:
       - name: '1.0.0'
-        git_url: https://github.com/BC-SECURITY/example-plugin
+        git_url: https://github.com/Simaptic-Labs/example-plugin
         ref: 'abcdefg1234567'
 ```
 
