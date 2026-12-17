@@ -31,3 +31,36 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: powershell-privesc
+  description: PowerShell privilege escalation modules (non-PowerUp)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-privesc/releases/assets/893294893
+    sha256: 3c22337e6dfcd1659c259aa89694c8244e86b74073ec36dd2104be1f5444fac2
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_privesc_ask
+    - powershell_privesc_bypassuac
+    - powershell_privesc_bypassuac_env
+    - powershell_privesc_bypassuac_eventvwr
+    - powershell_privesc_bypassuac_fodhelper
+    - powershell_privesc_bypassuac_fodhelper_progids
+    - powershell_privesc_bypassuac_sdctlbypass
+    - powershell_privesc_bypassuac_tokenmanipulation
+    - powershell_privesc_bypassuac_wscript
+    - powershell_privesc_getsystem
+    - powershell_privesc_gpp
+    - powershell_privesc_mcafee_sitelist
+    - powershell_privesc_ms16_032
+    - powershell_privesc_ms16_135
+    - powershell_privesc_printdemon
+    - powershell_privesc_printnightmare
+    - powershell_privesc_sweetpotato
+    - powershell_privesc_tater
+    - powershell_privesc_zerologon
