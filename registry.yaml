@@ -31,3 +31,20 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: python-lateral-movement
+  description: Python lateral movement and exploit modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-lateral-movement/releases/assets/893303980
+    sha256: 7e09a15f8b13a6266d81fb415c4ffcfcc17adb5ebd0d96aa82bb35473ccbfa2e
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - python_exploit_web_jboss_jmx
+    - python_lateral_movement_multi_ssh_command
+    - python_lateral_movement_multi_ssh_launcher
