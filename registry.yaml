@@ -31,3 +31,21 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: powershell-exploitation
+  description: PowerShell exploitation modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-exploitation/releases/assets/893294354
+    sha256: 3e8a8aaf350c1ec17ad3b8da95c6e164ef0957eef90a7a958faceea83fe7f498
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_exploitation_exploit_eternalblue
+    - powershell_exploitation_exploit_jboss
+    - powershell_exploitation_exploit_jenkins
+    - powershell_exploitation_invoke_spoolsample
