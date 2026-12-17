@@ -31,3 +31,32 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: csharp-core
+  description: BC Security C# modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.2.1
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-core/releases/assets/893284957
+    sha256: d113d109340f6b0b2fe567dc0d0fc9567be1798918a2718e833951a1bc14be44
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - csharp_code_execution_assembly
+    - csharp_code_execution_assemblyreflect
+    - csharp_code_execution_runcoff
+    - csharp_code_execution_shellcode
+    - csharp_management_patchetw
+    - csharp_management_patchlessamsi
+    - csharp_management_processinjection
+    - csharp_management_spawn
+    - csharp_management_stratumminer
+    - csharp_management_threadlessinject
+    - csharp_management_vnc
+    - csharp_situational_awareness_moriarty
+    - csharp_situational_awareness_sharphound
+    - csharp_situational_awareness_sharpsc
+    - csharp_situational_awareness_sharpwmi
