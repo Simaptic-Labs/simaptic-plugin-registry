@@ -31,3 +31,22 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: csharp-lateral
+  description: C# lateral movement modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-lateral/releases/assets/893302718
+    sha256: 853dbc0d017a9d2b53a7869818e40d3ea488c29e8a83a335559937ca8b61f85b
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - csharp_lateral_movement_sharpmapexec
+    - csharp_lateral_movement_sharpsqlpwn
+    - csharp_lateral_movement_sharpsvc
+    - csharp_lateral_movement_sqlrecon
+    - csharp_lateral_movement_whisker
