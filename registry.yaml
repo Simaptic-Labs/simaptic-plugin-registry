@@ -31,3 +31,23 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: csharp-ad-recon
+  description: C# AD reconnaissance modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-ad-recon/releases/assets/893309371
+    sha256: 4df6f09dbfc9b35ee6fb3087346631a521f10bbd6ca794ba699a2fc92ed50c57
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - csharp_situational_awareness_adcollector
+    - csharp_situational_awareness_edd
+    - csharp_situational_awareness_sharpedrchecker
+    - csharp_situational_awareness_sharpfinder
+    - csharp_situational_awareness_sharpshares
+    - csharp_situational_awareness_trufflesnout
