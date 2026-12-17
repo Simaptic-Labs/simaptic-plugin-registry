@@ -31,3 +31,36 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: powershell-credentials
+  description: PowerShell credential modules (non-mimikatz)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.1.1
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-credentials/releases/assets/893302338
+    sha256: fb7bf2e9651e88926c7d26b941ae66e547fb710e35ebc7802f64fd0cf3b3edab
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_credentials_aadconnect_creds
+    - powershell_credentials_azure_token_cache
+    - powershell_credentials_cached_domain_creds
+    - powershell_credentials_credential_injection
+    - powershell_credentials_domainpasswordspray
+    - powershell_credentials_enum_cred_store
+    - powershell_credentials_get_lapspasswords
+    - powershell_credentials_invoke_internal_monologue
+    - powershell_credentials_invoke_kerberoast
+    - powershell_credentials_invoke_ntlmextract
+    - powershell_credentials_invoke_vssextract
+    - powershell_credentials_keylogger
+    - powershell_credentials_powerdump
+    - powershell_credentials_sessiongopher
+    - powershell_credentials_sharpsecdump
+    - powershell_credentials_tokens
+    - powershell_credentials_usbkeylogger
+    - powershell_credentials_vault_credential
+    - powershell_credentials_veeamgetcreds
