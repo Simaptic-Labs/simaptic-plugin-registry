@@ -31,3 +31,27 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: python-persistence
+  description: Python persistence modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-persistence/releases/assets/893300209
+    sha256: 7e64072aae450c500f204e0ffebf98c53ac5e8e40e9799a636f4aa709e3fc2ab
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - python_persistence_linux_at_job
+    - python_persistence_multi_crontab
+    - python_persistence_multi_desktopfile
+    - python_persistence_osx_createhijacker
+    - python_persistence_osx_launchagent
+    - python_persistence_osx_launchagentuserlandpersistence
+    - python_persistence_osx_loginhook
+    - python_persistence_osx_mail
+    - python_persistence_osx_removelaunchagent
+    - python_persistence_python_startup_hook
