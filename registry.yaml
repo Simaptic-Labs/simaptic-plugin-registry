@@ -1236,3 +1236,36 @@ plugins:
     plugin_api: 1
     contents:
     - main
+- name: simaptic-default
+  description: 'The `simaptic-default` metapackage: the default core of module packs
+    that ship in Empire''s module bundle.'
+  authors:
+  - name: BC Security
+    handle: Simaptic-Labs
+    link: https://github.com/Simaptic-Labs
+  versions:
+  - name: 1.8.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-default/releases/assets/893616438
+    sha256: b9b525bcb496da76aaf3b79b7a56383bce7bc93c014d776d805ca8579f754e76
+    plugin_api: 1
+    dependencies:
+    - name: powershell-situational-awareness
+      version: ==1.0.2
+    - name: powershell-credentials
+      version: ==1.1.1
+    - name: powershell-management
+      version: ==1.0.2
+    - name: python-situational-awareness
+      version: ==1.0.1
+    - name: python-credentials
+      version: ==1.0.0
+    - name: python-management
+      version: ==1.0.0
+    - name: bof-trustedsec-sa
+      version: ==1.1.0
+    - name: csharp-core
+      version: ==1.2.1
+    - name: csharp-ghostpack
+      version: ==1.0.1
+    - name: csharp-sharpsploit
+      version: ==1.0.1
