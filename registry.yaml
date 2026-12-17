@@ -1,2 +1,33 @@
 schema_version: 2
-plugins: []
+plugins:
+- name: powershell-mimikatz
+  description: Mimikatz credential modules (Benjamin Delpy)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-mimikatz/releases/assets/893188996
+    sha256: 6a1e6c7d5b2015eed06b746cfe57579d4ee550949273563887f9f469f72fac62
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_credentials_mimikatz_cache
+    - powershell_credentials_mimikatz_certs
+    - powershell_credentials_mimikatz_command
+    - powershell_credentials_mimikatz_dcsync
+    - powershell_credentials_mimikatz_dcsync_hashdump
+    - powershell_credentials_mimikatz_extract_tickets
+    - powershell_credentials_mimikatz_golden_ticket
+    - powershell_credentials_mimikatz_keys
+    - powershell_credentials_mimikatz_logonpasswords
+    - powershell_credentials_mimikatz_lsadump
+    - powershell_credentials_mimikatz_mimitokens
+    - powershell_credentials_mimikatz_pth
+    - powershell_credentials_mimikatz_purge
+    - powershell_credentials_mimikatz_sam
+    - powershell_credentials_mimikatz_silver_ticket
+    - powershell_credentials_mimikatz_terminal_server
+    - powershell_credentials_mimikatz_trust_keys
