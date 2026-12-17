@@ -31,3 +31,51 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: powershell-powerview
+  description: PowerView AD enumeration modules (Will Schroeder)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-powerview/releases/assets/893295824
+    sha256: 72137b5d1d23153be453fac5d43818b3e09296c36bad735c0b73fbd31d7332e1
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_situational_awareness_network_powerview_find_foreign_group
+    - powershell_situational_awareness_network_powerview_find_foreign_user
+    - powershell_situational_awareness_network_powerview_find_gpo_computer_admin
+    - powershell_situational_awareness_network_powerview_find_gpo_location
+    - powershell_situational_awareness_network_powerview_find_localadmin_access
+    - powershell_situational_awareness_network_powerview_find_managed_security_group
+    - powershell_situational_awareness_network_powerview_get_cached_rdpconnection
+    - powershell_situational_awareness_network_powerview_get_computer
+    - powershell_situational_awareness_network_powerview_get_dfs_share
+    - powershell_situational_awareness_network_powerview_get_domain_controller
+    - powershell_situational_awareness_network_powerview_get_domain_policy
+    - powershell_situational_awareness_network_powerview_get_domain_trust
+    - powershell_situational_awareness_network_powerview_get_fileserver
+    - powershell_situational_awareness_network_powerview_get_forest
+    - powershell_situational_awareness_network_powerview_get_forest_domain
+    - powershell_situational_awareness_network_powerview_get_gpo
+    - powershell_situational_awareness_network_powerview_get_gpo_computer
+    - powershell_situational_awareness_network_powerview_get_group
+    - powershell_situational_awareness_network_powerview_get_group_member
+    - powershell_situational_awareness_network_powerview_get_localgroup
+    - powershell_situational_awareness_network_powerview_get_loggedon
+    - powershell_situational_awareness_network_powerview_get_object_acl
+    - powershell_situational_awareness_network_powerview_get_ou
+    - powershell_situational_awareness_network_powerview_get_rdp_session
+    - powershell_situational_awareness_network_powerview_get_session
+    - powershell_situational_awareness_network_powerview_get_site
+    - powershell_situational_awareness_network_powerview_get_subnet
+    - powershell_situational_awareness_network_powerview_get_subnet_ranges
+    - powershell_situational_awareness_network_powerview_get_user
+    - powershell_situational_awareness_network_powerview_map_domain_trust
+    - powershell_situational_awareness_network_powerview_process_hunter
+    - powershell_situational_awareness_network_powerview_set_ad_object
+    - powershell_situational_awareness_network_powerview_share_finder
+    - powershell_situational_awareness_network_powerview_user_hunter
