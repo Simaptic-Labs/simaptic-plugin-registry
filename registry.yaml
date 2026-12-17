@@ -31,3 +31,21 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: python-trollsploit
+  description: Python trollsploit modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-trollsploit/releases/assets/893300781
+    sha256: 891ce7ccac00e14b76daf845c66a2b4266a946aaaa94b676445a56a7163818a4
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - python_trollsploit_osx_change_background
+    - python_trollsploit_osx_login_message
+    - python_trollsploit_osx_say
+    - python_trollsploit_osx_thunderstruck
