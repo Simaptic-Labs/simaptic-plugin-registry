@@ -31,3 +31,21 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: csharp-sharp-suite
+  description: FuzzySecurity Sharp-Suite C# modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-sharp-suite/releases/assets/893300275
+    sha256: 79ad6f824a6480fb0b6f80d33ef8addd3e5f969b649404199b3f970d359b337a
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - csharp_management_desertnut
+    - csharp_management_swampthing
+    - csharp_management_urbanbishop
+    - csharp_management_windfarmdynamite
