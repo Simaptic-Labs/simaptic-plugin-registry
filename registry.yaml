@@ -31,3 +31,27 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: powershell-trollsploit
+  description: PowerShell trollsploit modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-trollsploit/releases/assets/893293899
+    sha256: 54e073a7d88969620d9a2406de40865a739a7ee18fb0a1b81b8c137ea68081d4
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_trollsploit_get_schwifty
+    - powershell_trollsploit_invoke_bsod
+    - powershell_trollsploit_message
+    - powershell_trollsploit_process_killer
+    - powershell_trollsploit_rick_ascii
+    - powershell_trollsploit_rick_astley
+    - powershell_trollsploit_thunderstruck
+    - powershell_trollsploit_voicetroll
+    - powershell_trollsploit_wallpaper
+    - powershell_trollsploit_wlmdr
