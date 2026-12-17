@@ -31,3 +31,28 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: python-management
+  description: Python management and code execution modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-management/releases/assets/893305709
+    sha256: 527ba79ce0b024ab2d2c2245c7d43b1a0594921f3abde4bb243f4625c2fd4fc4
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - python_code_execution_invoke_script
+    - python_code_execution_powershell_execution
+    - python_management_linux_clear_command_history
+    - python_management_linux_disable_firewall
+    - python_management_linux_hide_artifacts
+    - python_management_linux_impair_history_logging
+    - python_management_multi_kerberos_inject
+    - python_management_multi_socks
+    - python_management_multi_spawn
+    - python_management_osx_screen_sharing
+    - python_management_osx_shellcodeinject64
