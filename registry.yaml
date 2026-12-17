@@ -46,3 +46,16 @@ plugins:
     - modules
     modules:
     - csharp_management_sharpblock
+- name: tool-netexec
+  description: Run NetExec on the server through an agent's SOCKS proxy; ingest creds.
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-tool-netexec/releases/assets/893583138
+    sha256: 27a9d42d8cf3022708a1ef7de4d50de27b945cf7c7e8cfe75d68632b26db81c0
+    plugin_api: 1
+    contents:
+    - main
