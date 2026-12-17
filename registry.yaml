@@ -31,3 +31,22 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: powershell-exfiltration
+  description: PowerShell exfiltration modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-exfiltration/releases/assets/893283834
+    sha256: 77802a4197b9bab17a485a7b6ba23b157da90e1c48ae82604408a0c0ef376b3a
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_exfiltration_egresscheck
+    - powershell_exfiltration_exfil_dropbox
+    - powershell_exfiltration_invoke_exfil_protocol
+    - powershell_exfiltration_invoke_exfildatatogithub
+    - powershell_exfiltration_psransom
