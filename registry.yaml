@@ -31,3 +31,60 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: bof-trustedsec-remote-ops
+  description: TrustedSec Remote Operations BOFs
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-trustedsec-remote-ops/releases/assets/893282985
+    sha256: a1385e5c25467f6e7f7ee501ff7cede6d54662c7125045afc7574025911a2b60
+    plugin_api: 1
+    contents:
+    - modules
+    dependencies:
+    - name: csharp-core
+      version: '>=1.1.0'
+    modules:
+    - bof_credentials_ask_mfa
+    - bof_credentials_chromekey
+    - bof_credentials_get_azure_token
+    - bof_credentials_global_unprotect
+    - bof_credentials_lastpass
+    - bof_credentials_office_tokens
+    - bof_credentials_procdump
+    - bof_credentials_slack_cookie
+    - bof_credentials_slackkey
+    - bof_lateral_movement_shspawnas
+    - bof_management_adduser
+    - bof_management_addusertogroup
+    - bof_management_disableuser
+    - bof_management_enableuser
+    - bof_management_get_priv
+    - bof_management_processdestroy
+    - bof_management_processlisthandles
+    - bof_management_reg_delete
+    - bof_management_reg_save
+    - bof_management_reg_set
+    - bof_management_sc_config
+    - bof_management_sc_create
+    - bof_management_sc_delete
+    - bof_management_sc_description
+    - bof_management_sc_failure
+    - bof_management_sc_start
+    - bof_management_sc_stop
+    - bof_management_schtasksdelete
+    - bof_management_schtasksrun
+    - bof_management_schtasksstop
+    - bof_management_setuserpass
+    - bof_management_shutdown
+    - bof_management_stayawake
+    - bof_management_suspendresume
+    - bof_management_unexpireuser
+    - bof_persistence_ghost_task
+    - bof_persistence_schtaskscreate
+    - bof_privesc_adcs_request
+    - bof_privesc_adcs_request_on_behalf
+    - bof_privesc_make_token_cert
