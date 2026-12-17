@@ -46,3 +46,16 @@ plugins:
     - modules
     modules:
     - csharp_management_sharpblock
+- name: agent-c
+  description: Empire C agent (cpire) and its multi/c_exe stager
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 2.1.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-agent-c/releases/assets/893582393
+    sha256: 777cd9538e54f9dd6c6031237559afb524b27097a4bff860a48d33c7069442fc
+    plugin_api: 1
+    contents:
+    - main
