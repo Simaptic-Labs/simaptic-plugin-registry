@@ -31,3 +31,26 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: python-privesc
+  description: Python privilege escalation modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-privesc/releases/assets/893296480
+    sha256: f9079f2f69394ef4e3d10b7ca89a47e63b8a324ae9e7054d279d7a29668e0aa9
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - python_privesc_linux_linux_priv_checker
+    - python_privesc_linux_unix_privesc_check
+    - python_privesc_multi_bashdoor
+    - python_privesc_multi_cve_2021_3560
+    - python_privesc_multi_cve_2021_4034
+    - python_privesc_multi_sudo_spawn
+    - python_privesc_osx_dyld_print_to_file
+    - python_privesc_osx_piggyback
+    - python_privesc_windows_get_gpppasswords
