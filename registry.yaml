@@ -31,3 +31,43 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: python-collection
+  description: Python collection modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-collection/releases/assets/893287074
+    sha256: 69116a65413d5a9a38617fbd0400c22b59ba1635974d72932b33d5eeb65c40bb
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - python_collection_linux_hashdump
+    - python_collection_linux_keylogger
+    - python_collection_linux_mimipenguin
+    - python_collection_linux_pillage_user
+    - python_collection_linux_sniffer
+    - python_collection_linux_xkeylogger
+    - python_collection_osx_browser_dump
+    - python_collection_osx_clipboard
+    - python_collection_osx_hashdump
+    - python_collection_osx_imessage_dump
+    - python_collection_osx_kerberosdump
+    - python_collection_osx_keychaindump
+    - python_collection_osx_keychaindump_chainbreaker
+    - python_collection_osx_keychaindump_decrypt
+    - python_collection_osx_keylogger
+    - python_collection_osx_native_screenshot
+    - python_collection_osx_native_screenshot_mss
+    - python_collection_osx_osx_mic_record
+    - python_collection_osx_pillage_user
+    - python_collection_osx_prompt
+    - python_collection_osx_screensaver_alleyoop
+    - python_collection_osx_screenshot
+    - python_collection_osx_search_email
+    - python_collection_osx_sniffer
+    - python_collection_osx_webcam
+    - python_collection_windows_ticketdumper
