@@ -31,3 +31,28 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: bof-poolparty
+  description: PoolParty thread-pool BOFs (SafeBreach Labs)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-poolparty/releases/assets/893287584
+    sha256: a471a6deb5948dccfc389b7077501bd405d144c4a6ab59f29ee54c94ad4f1cc4
+    plugin_api: 1
+    contents:
+    - modules
+    dependencies:
+    - name: csharp-core
+      version: '>=1.1.0'
+    modules:
+    - bof_management_poolparty_v1
+    - bof_management_poolparty_v2
+    - bof_management_poolparty_v3
+    - bof_management_poolparty_v4
+    - bof_management_poolparty_v5
+    - bof_management_poolparty_v6
+    - bof_management_poolparty_v7
+    - bof_management_poolparty_v8
