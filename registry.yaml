@@ -31,3 +31,36 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: bof-outflank
+  description: Outflank BOF modules (Cornelis de Plaa)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-outflank/releases/assets/893281924
+    sha256: f5b900fc1261d68c2783dcecb19b564c04f6f35a318bc813223a71fc9fd6cae2
+    plugin_api: 1
+    contents:
+    - modules
+    dependencies:
+    - name: csharp-core
+      version: '>=1.1.0'
+    modules:
+    - bof_credentials_lapsdump
+    - bof_credentials_sprayad
+    - bof_credentials_wdtoggle
+    - bof_lateral_movement_addmachineaccount
+    - bof_management_startwebclient
+    - bof_situational_awareness_domaininfo
+    - bof_situational_awareness_findmodule
+    - bof_situational_awareness_findprochandle
+    - bof_situational_awareness_psc
+    - bof_situational_awareness_psk
+    - bof_situational_awareness_psm
+    - bof_situational_awareness_psw
+    - bof_situational_awareness_psx
+    - bof_situational_awareness_reconad
+    - bof_situational_awareness_smbinfo
+    - bof_situational_awareness_winver
