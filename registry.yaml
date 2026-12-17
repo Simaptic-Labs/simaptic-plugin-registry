@@ -46,3 +46,26 @@ plugins:
     - modules
     modules:
     - csharp_management_sharpblock
+- name: bof-espressocake
+  description: EspressoCake BOF modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-espressocake/releases/assets/893575286
+    sha256: d2237bd49eba1804451b642ab2d5f29aa74b9cfeabeb4296ff14f8bbafbc0254
+    plugin_api: 1
+    contents:
+    - modules
+    dependencies:
+    - name: csharp-core
+      version: '>=1.1.0'
+    modules:
+    - bof_collection_screenshotbof
+    - bof_management_defender_exclusions_creator_bof
+    - bof_privesc_toggle_token_privileges_bof
+    - bof_situational_awareness_cidentifyservicedependencies_bof
+    - bof_situational_awareness_defender_exclusions_bof
+    - bof_situational_awareness_readremoteprocesscommandline_bof
