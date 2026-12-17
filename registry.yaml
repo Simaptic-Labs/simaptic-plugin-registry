@@ -31,3 +31,32 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: bof-management
+  description: BOF management modules (community)
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-management/releases/assets/893279802
+    sha256: 2fdc3580f2ad272eef0d64cf274ffe9e61d1c6e0a85799ef63980310b51b1755
+    plugin_api: 1
+    contents:
+    - modules
+    dependencies:
+    - name: csharp-core
+      version: '>=1.1.0'
+    modules:
+    - bof_management_clipboard_window_inject
+    - bof_management_etw_patching
+    - bof_management_inject_amsi_bypass
+    - bof_management_inject_etw_bypass
+    - bof_management_patchit
+    - bof_management_spawn
+    - bof_management_spawnprocess
+    - bof_management_static_syscalls_apc_spawn
+    - bof_management_static_syscalls_inject
+    - bof_management_syscalls_shellcode_injection
+    - bof_management_unhook
+    - bof_situational_awareness_clipboard_window_inject_list
