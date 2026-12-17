@@ -46,3 +46,16 @@ plugins:
     - modules
     modules:
     - csharp_management_sharpblock
+- name: tool-nmap
+  description: Run nmap on the server through an agent's SOCKS proxy (TCP only).
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-tool-nmap/releases/assets/893582465
+    sha256: c7887c0b510bf49e30d44733d9d5fab69e3c3d9e17232a6c84f7663558d4cf74
+    plugin_api: 1
+    contents:
+    - main
