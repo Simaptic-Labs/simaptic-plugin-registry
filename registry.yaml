@@ -31,3 +31,21 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: csharp-persistence
+  description: C# persistence modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-persistence/releases/assets/893288663
+    sha256: a1ab9fdabdc9fbdceec6e19956626c16e143a77856fd79489f8586279865e745
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - csharp_persistence_sharpdoor
+    - csharp_persistence_sharpersist
+    - csharp_persistence_sharpstay
+    - csharp_persistence_sharpsuccessor
