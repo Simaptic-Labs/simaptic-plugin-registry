@@ -31,3 +31,21 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: python-credentials
+  description: Python credential modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-credentials/releases/assets/893303261
+    sha256: 0c315b6a98468dce07d60b17d52ebb5e90de69a07154cca29a070cf34f6f23af
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - python_credentials_aws_imds
+    - python_credentials_linux_keyring
+    - python_credentials_linux_proc_credential_dump
+    - python_credentials_steal_browser_cookies
