@@ -31,3 +31,31 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+- name: powershell-lateral-movement
+  description: PowerShell lateral movement modules
+  authors:
+  - handle: '@BCSecurity'
+    link: https://bc-security.org
+    name: BC Security
+  versions:
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-lateral-movement/releases/assets/893286915
+    sha256: 3fb6d5e5d856a8524045a35cba5a0c3ea185e8a05edafa7439e0251a58fc8568
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_lateral_movement_inveigh_relay
+    - powershell_lateral_movement_invoke_dcom
+    - powershell_lateral_movement_invoke_executemsbuild
+    - powershell_lateral_movement_invoke_portfwd
+    - powershell_lateral_movement_invoke_psexec
+    - powershell_lateral_movement_invoke_psremoting
+    - powershell_lateral_movement_invoke_rdphijack
+    - powershell_lateral_movement_invoke_smbexec
+    - powershell_lateral_movement_invoke_sqloscmd
+    - powershell_lateral_movement_invoke_sshcommand
+    - powershell_lateral_movement_invoke_wmi
+    - powershell_lateral_movement_invoke_wmi_debugger
+    - powershell_lateral_movement_jenkins_script_console
+    - powershell_lateral_movement_new_gpo_immediate_task
