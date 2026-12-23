@@ -156,6 +156,32 @@ plugins:
     - bof_situational_awareness_reconad
     - bof_situational_awareness_smbinfo
     - bof_situational_awareness_winver
+  - name: 1.0.3
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-outflank/releases/assets/925623166
+    sha256: 83983fb8526e5424bf4058756571f8533ec3d7662117382bf486efdc13617803
+    plugin_api: 1
+    contents:
+    - modules
+    dependencies:
+    - name: csharp-core
+      version: '>=1.1.0'
+    modules:
+    - bof_credentials_lapsdump
+    - bof_credentials_sprayad
+    - bof_credentials_wdtoggle
+    - bof_lateral_movement_addmachineaccount
+    - bof_management_startwebclient
+    - bof_situational_awareness_domaininfo
+    - bof_situational_awareness_findmodule
+    - bof_situational_awareness_findprochandle
+    - bof_situational_awareness_psc
+    - bof_situational_awareness_psk
+    - bof_situational_awareness_psm
+    - bof_situational_awareness_psw
+    - bof_situational_awareness_psx
+    - bof_situational_awareness_reconad
+    - bof_situational_awareness_smbinfo
+    - bof_situational_awareness_winver
 - name: bof-poolparty
   description: PoolParty thread-pool BOFs (SafeBreach Labs)
   authors:
