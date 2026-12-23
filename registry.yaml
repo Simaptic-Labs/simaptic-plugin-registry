@@ -1318,6 +1318,24 @@ plugins:
     - python_management_multi_spawn
     - python_management_osx_screen_sharing
     - python_management_osx_shellcodeinject64
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-management/releases/assets/929063228
+    sha256: c657940e8b89924940c5c75a446182a51cf1b3d19c8e542fc222c5f672940578
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - python_code_execution_invoke_script
+    - python_code_execution_powershell_execution
+    - python_management_linux_clear_command_history
+    - python_management_linux_disable_firewall
+    - python_management_linux_hide_artifacts
+    - python_management_linux_impair_history_logging
+    - python_management_multi_kerberos_inject
+    - python_management_multi_socks
+    - python_management_multi_spawn
+    - python_management_osx_screen_sharing
+    - python_management_osx_shellcodeinject64
 - name: python-persistence
   description: Python persistence modules
   authors:
