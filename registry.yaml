@@ -1180,6 +1180,22 @@ plugins:
     - python_privesc_osx_dyld_print_to_file
     - python_privesc_osx_piggyback
     - python_privesc_windows_get_gpppasswords
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-privesc/releases/assets/928952684
+    sha256: 034c80745350deca623ab20e264218c8e1789cbf504d12e806a7d95730fb8f08
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - python_privesc_linux_linux_priv_checker
+    - python_privesc_linux_unix_privesc_check
+    - python_privesc_multi_bashdoor
+    - python_privesc_multi_cve_2021_3560
+    - python_privesc_multi_cve_2021_4034
+    - python_privesc_multi_sudo_spawn
+    - python_privesc_osx_dyld_print_to_file
+    - python_privesc_osx_piggyback
+    - python_privesc_windows_get_gpppasswords
 - name: python-situational-awareness
   description: Python situational awareness and discovery modules
   authors:
