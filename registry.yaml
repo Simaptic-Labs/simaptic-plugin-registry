@@ -1738,3 +1738,28 @@ plugins:
       version: ==1.0.1
     - name: csharp-sharpsploit
       version: ==1.0.1
+  - name: 1.9.0
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-default/releases/assets/929104405
+    sha256: ae60ebfc78bd7e922985cfd7f4831d23077eaa0fa734ec8e4151a05eb0cd7469
+    plugin_api: 1
+    dependencies:
+    - name: powershell-situational-awareness
+      version: ==1.0.3
+    - name: powershell-credentials
+      version: ==1.1.2
+    - name: powershell-management
+      version: ==1.0.3
+    - name: python-situational-awareness
+      version: ==1.0.2
+    - name: python-credentials
+      version: ==1.0.0
+    - name: python-management
+      version: ==1.0.1
+    - name: bof-trustedsec-sa
+      version: ==1.1.1
+    - name: csharp-core
+      version: ==1.2.2
+    - name: csharp-ghostpack
+      version: ==1.0.1
+    - name: csharp-sharpsploit
+      version: ==1.0.1
