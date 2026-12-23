@@ -756,6 +756,32 @@ plugins:
     - powershell_credentials_usbkeylogger
     - powershell_credentials_vault_credential
     - powershell_credentials_veeamgetcreds
+  - name: 1.1.2
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-credentials/releases/assets/929064691
+    sha256: 0eb856d23d82e1bf3d39c966f13a86ec025cc3df5c54c7c3735b0451ea2c65aa
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_credentials_aadconnect_creds
+    - powershell_credentials_azure_token_cache
+    - powershell_credentials_cached_domain_creds
+    - powershell_credentials_credential_injection
+    - powershell_credentials_domainpasswordspray
+    - powershell_credentials_enum_cred_store
+    - powershell_credentials_get_lapspasswords
+    - powershell_credentials_invoke_internal_monologue
+    - powershell_credentials_invoke_kerberoast
+    - powershell_credentials_invoke_ntlmextract
+    - powershell_credentials_invoke_vssextract
+    - powershell_credentials_keylogger
+    - powershell_credentials_powerdump
+    - powershell_credentials_sessiongopher
+    - powershell_credentials_sharpsecdump
+    - powershell_credentials_tokens
+    - powershell_credentials_usbkeylogger
+    - powershell_credentials_vault_credential
+    - powershell_credentials_veeamgetcreds
 - name: powershell-exfiltration
   description: PowerShell exfiltration modules
   authors:
