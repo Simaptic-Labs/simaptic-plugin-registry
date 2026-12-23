@@ -60,6 +60,22 @@ plugins:
     - bof_situational_awareness_cidentifyservicedependencies_bof
     - bof_situational_awareness_defender_exclusions_bof
     - bof_situational_awareness_readremoteprocesscommandline_bof
+  - name: 1.0.1
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-espressocake/releases/assets/928712416
+    sha256: 9fca8887ce7162ed36f6cf812346ff57bf1210be997b5d093aeda6195c84b462
+    plugin_api: 1
+    contents:
+    - modules
+    dependencies:
+    - name: csharp-core
+      version: '>=1.1.0'
+    modules:
+    - bof_collection_screenshotbof
+    - bof_management_defender_exclusions_creator_bof
+    - bof_privesc_toggle_token_privileges_bof
+    - bof_situational_awareness_cidentifyservicedependencies_bof
+    - bof_situational_awareness_defender_exclusions_bof
+    - bof_situational_awareness_readremoteprocesscommandline_bof
 - name: bof-management
   description: BOF management modules (community)
   authors:
