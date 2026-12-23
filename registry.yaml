@@ -13,6 +13,12 @@ plugins:
     plugin_api: 1
     contents:
     - main
+  - name: 2.1.1
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-agent-c/releases/assets/928760044
+    sha256: 1936aee43fc5f926b0a24743afe62aa5930c51f2fec2fe972618eb819a19e5c1
+    plugin_api: 1
+    contents:
+    - main
 - name: bof-credentials
   description: BOF credential modules (community)
   authors:
