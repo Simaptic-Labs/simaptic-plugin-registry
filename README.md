@@ -8,11 +8,11 @@ The `main` branch holds the workflows that merge changes.
 
 1. A pack's release workflow opens a PR against `1.x`.
 2. Registry CI checks the entry, including that the released file matches it.
-3. A maintainer approves the PR. Approving doesn't start the merge: the daily reconcile
-   run does. To merge at once, run
+3. A maintainer approves the PR. Approving doesn't start the merge: the next reconcile
+   run does. Reconcile runs daily and after each merge into `1.x`. To merge at once, run
    `gh workflow run gate.yml -R Simaptic-Labs/simaptic-plugin-registry -f pr=<number>`.
 
-The first version of a new pack is merged by an owner.
+An owner merges any other PR, and the first version of a new pack.
 
 A published version can't be changed or removed. Replace a bad one with a newer version.
 
@@ -28,3 +28,6 @@ yourself, use a `simaptic-ce` checkout installed with `uv sync --locked` in its
 uv run --project <simaptic-ce>/server --no-sync python <simaptic-pack-ci>/registry-ci/check.py \
   --base <registry.yaml on 1.x> --head <changed registry.yaml> --simaptic-ce <simaptic-ce>
 ```
+
+If the change is to a private pack, set `SIMAPTIC_PLUGIN_MARKETPLACE__GITHUB__TOKEN` to a
+token that can read it.
