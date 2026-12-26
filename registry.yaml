@@ -890,6 +890,27 @@ plugins:
     - powershell_lateral_movement_invoke_wmi_debugger
     - powershell_lateral_movement_jenkins_script_console
     - powershell_lateral_movement_new_gpo_immediate_task
+  - name: 1.0.3
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-lateral-movement/releases/assets/944229363
+    sha256: 15764c54adb978f5c3b92047372fddc7c258e27523ce7ca063c6300e87baf526
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_lateral_movement_inveigh_relay
+    - powershell_lateral_movement_invoke_dcom
+    - powershell_lateral_movement_invoke_executemsbuild
+    - powershell_lateral_movement_invoke_portfwd
+    - powershell_lateral_movement_invoke_psexec
+    - powershell_lateral_movement_invoke_psremoting
+    - powershell_lateral_movement_invoke_rdphijack
+    - powershell_lateral_movement_invoke_smbexec
+    - powershell_lateral_movement_invoke_sqloscmd
+    - powershell_lateral_movement_invoke_sshcommand
+    - powershell_lateral_movement_invoke_wmi
+    - powershell_lateral_movement_invoke_wmi_debugger
+    - powershell_lateral_movement_jenkins_script_console
+    - powershell_lateral_movement_new_gpo_immediate_task
 - name: powershell-management
   description: PowerShell management modules
   authors:
