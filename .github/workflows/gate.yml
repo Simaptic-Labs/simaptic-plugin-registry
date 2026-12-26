@@ -10,8 +10,9 @@ name: Registry gate
 # can query and fetch any pack repo. The merge token (contents and pull-requests
 # write on the registry only) is minted in its own step immediately before the
 # gate step. GITHUB_TOKEN is only used for same-repo reads and for the
-# `registry-gate` commit status on the PR head (success when merged, failure with
-# the first problem when refused, error when the gate crashed or never ran):
+# `registry-gate` commit status on the PR head (success when merged, pending while
+# it waits for a maintainer's approval, failure with the first problem when
+# refused, error when the gate crashed or never ran):
 # runs from workflow_run are not attached to the PR, so that status is the PR's
 # red or green check. Fork PRs never merge: a fork's CI run is skipped by the job
 # `if` (no status is posted), and a dispatched fork PR is refused by gate.py.
@@ -165,7 +166,7 @@ jobs:
             sha=$(jq -r '.sha // ""' gate-result.json 2>/dev/null) || sha=""
           fi
           case "$state" in
-            success|failure|error) ;;
+            success|failure|error|pending) ;;
             *) state=error ;;
           esac
           sha=${sha:-${PR_HEAD_SHA:-$CI_HEAD_SHA}}
