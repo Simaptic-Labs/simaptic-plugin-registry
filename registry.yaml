@@ -8,25 +8,25 @@ plugins:
     name: BC Security
   versions:
   - name: 2.1.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-agent-c/releases/assets/893582393
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-agent-c/releases/download/v2.1.0/agent_c-2.1.0.tar.gz
     sha256: 777cd9538e54f9dd6c6031237559afb524b27097a4bff860a48d33c7069442fc
     plugin_api: 1
     contents:
     - main
   - name: 2.1.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-agent-c/releases/assets/928760044
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-agent-c/releases/download/v2.1.1/agent_c-2.1.1.tar.gz
     sha256: 1936aee43fc5f926b0a24743afe62aa5930c51f2fec2fe972618eb819a19e5c1
     plugin_api: 1
     contents:
     - main
   - name: 2.1.2
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-agent-c/releases/assets/928780480
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-agent-c/releases/download/v2.1.2/agent_c-2.1.2.tar.gz
     sha256: 0263c63d47d77c0bdefc36a515b707e9484656663cfb6c2a4904942c14a57c6a
     plugin_api: 1
     contents:
     - main
   - name: 2.1.3
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-agent-c/releases/assets/928848803
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-agent-c/releases/download/v2.1.3/agent_c-2.1.3.tar.gz
     sha256: 6754e31e47adc3a25e186ae39d9ae988d51cb4271377f192d3073a799601f9f0
     plugin_api: 1
     contents:
@@ -39,7 +39,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.1.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-credentials/releases/assets/893273599
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-credentials/releases/download/v1.1.0/bof_credentials-1.1.0.tar.gz
     sha256: 57f0fa1b9ad04ae9c2ea33b6cd3bd546b6fb28cc52d4532f5d6f9bff532d30ac
     plugin_api: 1
     contents:
@@ -56,7 +56,7 @@ plugins:
     - bof_credentials_static_syscalls_dump
     - bof_credentials_tgtdelegation
   - name: 1.1.2
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-credentials/releases/assets/925624068
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-credentials/releases/download/v1.1.2/bof_credentials-1.1.2.tar.gz
     sha256: 484055882b868e10b25632e30b87cbd6f0993b992940db9a98fc86189585e34e
     plugin_api: 1
     contents:
@@ -80,7 +80,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-espressocake/releases/assets/893575286
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-espressocake/releases/download/v1.0.0/bof_espressocake-1.0.0.tar.gz
     sha256: d2237bd49eba1804451b642ab2d5f29aa74b9cfeabeb4296ff14f8bbafbc0254
     plugin_api: 1
     contents:
@@ -96,7 +96,7 @@ plugins:
     - bof_situational_awareness_defender_exclusions_bof
     - bof_situational_awareness_readremoteprocesscommandline_bof
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-espressocake/releases/assets/928712416
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-espressocake/releases/download/v1.0.1/bof_espressocake-1.0.1.tar.gz
     sha256: 9fca8887ce7162ed36f6cf812346ff57bf1210be997b5d093aeda6195c84b462
     plugin_api: 1
     contents:
@@ -119,7 +119,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-management/releases/assets/893279802
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-management/releases/download/v1.0.1/bof_management-1.0.1.tar.gz
     sha256: 2fdc3580f2ad272eef0d64cf274ffe9e61d1c6e0a85799ef63980310b51b1755
     plugin_api: 1
     contents:
@@ -141,7 +141,7 @@ plugins:
     - bof_management_unhook
     - bof_situational_awareness_clipboard_window_inject_list
   - name: 1.0.3
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-management/releases/assets/925623996
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-management/releases/download/v1.0.3/bof_management-1.0.3.tar.gz
     sha256: 238b9d2b1f4546e53eb38ec0d4fe08941135696e23e5d440a7c1d3978076aecb
     plugin_api: 1
     contents:
@@ -170,7 +170,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-outflank/releases/assets/893281924
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-outflank/releases/download/v1.0.1/bof_outflank-1.0.1.tar.gz
     sha256: f5b900fc1261d68c2783dcecb19b564c04f6f35a318bc813223a71fc9fd6cae2
     plugin_api: 1
     contents:
@@ -196,7 +196,7 @@ plugins:
     - bof_situational_awareness_smbinfo
     - bof_situational_awareness_winver
   - name: 1.0.3
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-outflank/releases/assets/925623166
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-outflank/releases/download/v1.0.3/bof_outflank-1.0.3.tar.gz
     sha256: 83983fb8526e5424bf4058756571f8533ec3d7662117382bf486efdc13617803
     plugin_api: 1
     contents:
@@ -229,7 +229,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-poolparty/releases/assets/893287584
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-poolparty/releases/download/v1.0.0/bof_poolparty-1.0.0.tar.gz
     sha256: a471a6deb5948dccfc389b7077501bd405d144c4a6ab59f29ee54c94ad4f1cc4
     plugin_api: 1
     contents:
@@ -247,7 +247,7 @@ plugins:
     - bof_management_poolparty_v7
     - bof_management_poolparty_v8
   - name: 1.0.2
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-poolparty/releases/assets/949566406
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-poolparty/releases/download/v1.0.2/bof_poolparty-1.0.2.tar.gz
     sha256: 3e9644456494d08ea7ec6460bab66510e38ca0686011c86c21518a120a868549
     plugin_api: 1
     contents:
@@ -272,7 +272,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-trustedsec-remote-ops/releases/assets/893282985
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-trustedsec-remote-ops/releases/download/v1.0.0/bof_trustedsec_remote_ops-1.0.0.tar.gz
     sha256: a1385e5c25467f6e7f7ee501ff7cede6d54662c7125045afc7574025911a2b60
     plugin_api: 1
     contents:
@@ -329,7 +329,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.1.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-trustedsec-sa/releases/assets/893303090
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-trustedsec-sa/releases/download/v1.1.0/bof_trustedsec_sa-1.1.0.tar.gz
     sha256: 3788a3abdca434af31820f95e99ceeafc465ee99fa9176e7752956752b300616
     plugin_api: 1
     contents:
@@ -394,7 +394,7 @@ plugins:
     - bof_situational_awareness_windowlist
     - bof_situational_awareness_wmi_query
   - name: 1.1.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-trustedsec-sa/releases/assets/925548702
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-trustedsec-sa/releases/download/v1.1.1/bof_trustedsec_sa-1.1.1.tar.gz
     sha256: d3ac2ef8e96b57b357b6e3293335b13202758e36510a35a494fc8f8f157b798f
     plugin_api: 1
     contents:
@@ -466,7 +466,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-yaxser/releases/assets/893273965
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-bof-yaxser/releases/download/v1.0.1/bof_yaxser-1.0.1.tar.gz
     sha256: 83f43ee07c660b920caba7ccfa0906f8ecc8261a3b9ea85e08634b46bfa2527a
     plugin_api: 1
     contents:
@@ -485,7 +485,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-ad-recon/releases/assets/893309371
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-ad-recon/releases/download/v1.0.0/csharp_ad_recon-1.0.0.tar.gz
     sha256: 4df6f09dbfc9b35ee6fb3087346631a521f10bbd6ca794ba699a2fc92ed50c57
     plugin_api: 1
     contents:
@@ -505,7 +505,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-ccob/releases/assets/893278799
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-ccob/releases/download/v1.0.0/csharp_ccob-1.0.0.tar.gz
     sha256: 11e15e52cc5d9ae1386b7d44d3c28c457e1d67d69446f3e7a0b9e0faeb385729
     plugin_api: 1
     contents:
@@ -520,7 +520,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-collection/releases/assets/893281630
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-collection/releases/download/v1.0.0/csharp_collection-1.0.0.tar.gz
     sha256: da85b105d55960ae114c396625f244d7ab0dff01a1c993d84c226300357bd8ed
     plugin_api: 1
     contents:
@@ -538,7 +538,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.2.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-core/releases/assets/893284957
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-core/releases/download/v1.2.1/csharp_core-1.2.1.tar.gz
     sha256: d113d109340f6b0b2fe567dc0d0fc9567be1798918a2718e833951a1bc14be44
     plugin_api: 1
     contents:
@@ -560,7 +560,7 @@ plugins:
     - csharp_situational_awareness_sharpsc
     - csharp_situational_awareness_sharpwmi
   - name: 1.2.2
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-core/releases/assets/929085307
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-core/releases/download/v1.2.2/csharp_core-1.2.2.tar.gz
     sha256: c683d806c20eb3aee6580aee5a6c2199b239c203f21a21c42997d8bd05a90881
     plugin_api: 1
     contents:
@@ -589,7 +589,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.1.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-credentials/releases/assets/893292511
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-credentials/releases/download/v1.1.0/csharp_credentials-1.1.0.tar.gz
     sha256: 4738685d7a589952c0fb4f276759a359c167d3091ba3f82287a6df78328046ad
     plugin_api: 1
     contents:
@@ -610,7 +610,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-ghostpack/releases/assets/893305637
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-ghostpack/releases/download/v1.0.1/csharp_ghostpack-1.0.1.tar.gz
     sha256: b2d2d7cd54302bc7927de626efd6126ee92ff4e5c8cbf47cc357a3f611380a20
     plugin_api: 1
     contents:
@@ -630,7 +630,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-lateral/releases/assets/893302718
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-lateral/releases/download/v1.0.0/csharp_lateral-1.0.0.tar.gz
     sha256: 853dbc0d017a9d2b53a7869818e40d3ea488c29e8a83a335559937ca8b61f85b
     plugin_api: 1
     contents:
@@ -649,7 +649,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-persistence/releases/assets/893288663
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-persistence/releases/download/v1.0.0/csharp_persistence-1.0.0.tar.gz
     sha256: a1ab9fdabdc9fbdceec6e19956626c16e143a77856fd79489f8586279865e745
     plugin_api: 1
     contents:
@@ -667,7 +667,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-sharp-suite/releases/assets/893300275
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-sharp-suite/releases/download/v1.0.0/csharp_sharp_suite-1.0.0.tar.gz
     sha256: 79ad6f824a6480fb0b6f80d33ef8addd3e5f969b649404199b3f970d359b337a
     plugin_api: 1
     contents:
@@ -685,7 +685,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-csharp-sharpsploit/releases/assets/893289730
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-sharpsploit/releases/download/v1.0.1/csharp_sharpsploit-1.0.1.tar.gz
     sha256: c7e4f4b51ff268679889be361d7fae1457c59cfd0a5b98cb6f16b26aeef4981a
     plugin_api: 1
     contents:
@@ -732,7 +732,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-code-execution/releases/assets/893295283
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-code-execution/releases/download/v1.0.1/powershell_code_execution-1.0.1.tar.gz
     sha256: ad1be559f05fb5c4f988b57eb4a6e50f9af61fbf9e4f122bc4c28a044ec3a4d6
     plugin_api: 1
     contents:
@@ -771,7 +771,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.1.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-credentials/releases/assets/893302338
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-credentials/releases/download/v1.1.1/powershell_credentials-1.1.1.tar.gz
     sha256: fb7bf2e9651e88926c7d26b941ae66e547fb710e35ebc7802f64fd0cf3b3edab
     plugin_api: 1
     contents:
@@ -797,7 +797,7 @@ plugins:
     - powershell_credentials_vault_credential
     - powershell_credentials_veeamgetcreds
   - name: 1.1.2
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-credentials/releases/assets/929064691
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-credentials/releases/download/v1.1.2/powershell_credentials-1.1.2.tar.gz
     sha256: 0eb856d23d82e1bf3d39c966f13a86ec025cc3df5c54c7c3735b0451ea2c65aa
     plugin_api: 1
     contents:
@@ -830,7 +830,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-exfiltration/releases/assets/893283834
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-exfiltration/releases/download/v1.0.0/powershell_exfiltration-1.0.0.tar.gz
     sha256: 77802a4197b9bab17a485a7b6ba23b157da90e1c48ae82604408a0c0ef376b3a
     plugin_api: 1
     contents:
@@ -849,7 +849,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-exploitation/releases/assets/893294354
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-exploitation/releases/download/v1.0.1/powershell_exploitation-1.0.1.tar.gz
     sha256: 3e8a8aaf350c1ec17ad3b8da95c6e164ef0957eef90a7a958faceea83fe7f498
     plugin_api: 1
     contents:
@@ -867,7 +867,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-lateral-movement/releases/assets/893286915
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-lateral-movement/releases/download/v1.0.1/powershell_lateral_movement-1.0.1.tar.gz
     sha256: 3fb6d5e5d856a8524045a35cba5a0c3ea185e8a05edafa7439e0251a58fc8568
     plugin_api: 1
     contents:
@@ -888,7 +888,7 @@ plugins:
     - powershell_lateral_movement_jenkins_script_console
     - powershell_lateral_movement_new_gpo_immediate_task
   - name: 1.0.2
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-lateral-movement/releases/assets/929049745
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-lateral-movement/releases/download/v1.0.2/powershell_lateral_movement-1.0.2.tar.gz
     sha256: 167ba585e11fecd5d74d8c152f4d89f7ba6a895e758814de3698c2d2ddc53eee
     plugin_api: 1
     contents:
@@ -909,7 +909,7 @@ plugins:
     - powershell_lateral_movement_jenkins_script_console
     - powershell_lateral_movement_new_gpo_immediate_task
   - name: 1.0.3
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-lateral-movement/releases/assets/944229363
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-lateral-movement/releases/download/v1.0.3/powershell_lateral_movement-1.0.3.tar.gz
     sha256: 15764c54adb978f5c3b92047372fddc7c258e27523ce7ca063c6300e87baf526
     plugin_api: 1
     contents:
@@ -937,7 +937,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.2
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-management/releases/assets/893300594
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-management/releases/download/v1.0.2/powershell_management-1.0.2.tar.gz
     sha256: 95f900833f76b9645a9803cb20def84e781da88ea73cbc99c7ef5d70b5d496f8
     plugin_api: 1
     contents:
@@ -991,7 +991,7 @@ plugins:
     - powershell_management_wdigest_downgrade
     - powershell_management_zipfolder
   - name: 1.0.3
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-management/releases/assets/929067566
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-management/releases/download/v1.0.3/powershell_management-1.0.3.tar.gz
     sha256: bda8de6741b6d0e1d7a461fa2a564254e933ceef212640469fd6f9f1c36da7bb
     plugin_api: 1
     contents:
@@ -1052,7 +1052,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-mimikatz/releases/assets/893188996
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-mimikatz/releases/download/v1.0.0/powershell_mimikatz-1.0.0.tar.gz
     sha256: 6a1e6c7d5b2015eed06b746cfe57579d4ee550949273563887f9f469f72fac62
     plugin_api: 1
     contents:
@@ -1083,7 +1083,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-persistence/releases/assets/893306677
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-persistence/releases/download/v1.0.1/powershell_persistence-1.0.1.tar.gz
     sha256: 44f2eee8005446b6ffa44ebf61b6260066c9a03375153fb518b28f688f20c591
     plugin_api: 1
     contents:
@@ -1117,7 +1117,7 @@ plugins:
     - powershell_persistence_userland_registry
     - powershell_persistence_userland_schtasks
   - name: 1.0.3
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-persistence/releases/assets/929048621
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-persistence/releases/download/v1.0.3/powershell_persistence-1.0.3.tar.gz
     sha256: 51dc8cc5e25140486545a3b6270cddd661a1b0312689c056f12effa0b3d0f4c1
     plugin_api: 1
     contents:
@@ -1158,7 +1158,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-powerup/releases/assets/893291850
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-powerup/releases/download/v1.0.1/powershell_powerup-1.0.1.tar.gz
     sha256: da7c30756123f868a00eabfed8e82fb1620fc6b424914126e7db90f8ec302902
     plugin_api: 1
     contents:
@@ -1180,7 +1180,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-powerview/releases/assets/893295824
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-powerview/releases/download/v1.0.0/powershell_powerview-1.0.0.tar.gz
     sha256: 72137b5d1d23153be453fac5d43818b3e09296c36bad735c0b73fbd31d7332e1
     plugin_api: 1
     contents:
@@ -1228,7 +1228,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-privesc/releases/assets/893294893
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-privesc/releases/download/v1.0.0/powershell_privesc-1.0.0.tar.gz
     sha256: 3c22337e6dfcd1659c259aa89694c8244e86b74073ec36dd2104be1f5444fac2
     plugin_api: 1
     contents:
@@ -1261,7 +1261,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.2
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-situational-awareness/releases/assets/893294930
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-situational-awareness/releases/download/v1.0.2/powershell_situational_awareness-1.0.2.tar.gz
     sha256: 6566f0e69ebbcd4b945959a5601a96f61d9104f28fd92c51138f068a69a82830
     plugin_api: 1
     contents:
@@ -1336,7 +1336,7 @@ plugins:
     - powershell_situational_awareness_network_web_beacon
     - powershell_situational_awareness_network_wifi_discovery
   - name: 1.0.3
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-situational-awareness/releases/assets/929063811
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-situational-awareness/releases/download/v1.0.3/powershell_situational_awareness-1.0.3.tar.gz
     sha256: dc842e071c7805b212ba347cbb8786a0c3ae73b68b7a6200cd8b898cda44ba82
     plugin_api: 1
     contents:
@@ -1411,7 +1411,7 @@ plugins:
     - powershell_situational_awareness_network_web_beacon
     - powershell_situational_awareness_network_wifi_discovery
   - name: 1.0.4
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-situational-awareness/releases/assets/944229361
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-situational-awareness/releases/download/v1.0.4/powershell_situational_awareness-1.0.4.tar.gz
     sha256: f2af4165720b2954d925b3a0724e2b7c9483afd07a2291cfe8ca0999a64aafea
     plugin_api: 1
     contents:
@@ -1493,7 +1493,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-trollsploit/releases/assets/893293899
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-powershell-trollsploit/releases/download/v1.0.0/powershell_trollsploit-1.0.0.tar.gz
     sha256: 54e073a7d88969620d9a2406de40865a739a7ee18fb0a1b81b8c137ea68081d4
     plugin_api: 1
     contents:
@@ -1517,7 +1517,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-collection/releases/assets/893287074
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-python-collection/releases/download/v1.0.0/python_collection-1.0.0.tar.gz
     sha256: 69116a65413d5a9a38617fbd0400c22b59ba1635974d72932b33d5eeb65c40bb
     plugin_api: 1
     contents:
@@ -1557,7 +1557,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-credentials/releases/assets/893303261
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-python-credentials/releases/download/v1.0.0/python_credentials-1.0.0.tar.gz
     sha256: 0c315b6a98468dce07d60b17d52ebb5e90de69a07154cca29a070cf34f6f23af
     plugin_api: 1
     contents:
@@ -1575,7 +1575,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-lateral-movement/releases/assets/893303980
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-python-lateral-movement/releases/download/v1.0.0/python_lateral_movement-1.0.0.tar.gz
     sha256: 7e09a15f8b13a6266d81fb415c4ffcfcc17adb5ebd0d96aa82bb35473ccbfa2e
     plugin_api: 1
     contents:
@@ -1592,7 +1592,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-management/releases/assets/893305709
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-python-management/releases/download/v1.0.0/python_management-1.0.0.tar.gz
     sha256: 527ba79ce0b024ab2d2c2245c7d43b1a0594921f3abde4bb243f4625c2fd4fc4
     plugin_api: 1
     contents:
@@ -1610,7 +1610,7 @@ plugins:
     - python_management_osx_screen_sharing
     - python_management_osx_shellcodeinject64
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-management/releases/assets/929063228
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-python-management/releases/download/v1.0.1/python_management-1.0.1.tar.gz
     sha256: c657940e8b89924940c5c75a446182a51cf1b3d19c8e542fc222c5f672940578
     plugin_api: 1
     contents:
@@ -1635,7 +1635,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-persistence/releases/assets/893300209
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-python-persistence/releases/download/v1.0.0/python_persistence-1.0.0.tar.gz
     sha256: 7e64072aae450c500f204e0ffebf98c53ac5e8e40e9799a636f4aa709e3fc2ab
     plugin_api: 1
     contents:
@@ -1659,7 +1659,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-privesc/releases/assets/893296480
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-python-privesc/releases/download/v1.0.0/python_privesc-1.0.0.tar.gz
     sha256: f9079f2f69394ef4e3d10b7ca89a47e63b8a324ae9e7054d279d7a29668e0aa9
     plugin_api: 1
     contents:
@@ -1675,7 +1675,7 @@ plugins:
     - python_privesc_osx_piggyback
     - python_privesc_windows_get_gpppasswords
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-privesc/releases/assets/928952684
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-python-privesc/releases/download/v1.0.1/python_privesc-1.0.1.tar.gz
     sha256: 034c80745350deca623ab20e264218c8e1789cbf504d12e806a7d95730fb8f08
     plugin_api: 1
     contents:
@@ -1698,7 +1698,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-situational-awareness/releases/assets/893572776
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-python-situational-awareness/releases/download/v1.0.1/python_situational_awareness-1.0.1.tar.gz
     sha256: 86195a0ccaa305a29d22beec3ce6dc717483ec0a8a7308ffbde94de99aad0cf8
     plugin_api: 1
     contents:
@@ -1737,7 +1737,7 @@ plugins:
     - python_situational_awareness_network_port_scan
     - python_situational_awareness_network_smb_mount
   - name: 1.0.2
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-situational-awareness/releases/assets/928951411
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-python-situational-awareness/releases/download/v1.0.2/python_situational_awareness-1.0.2.tar.gz
     sha256: 26099b19fd4b3d7bf2c1d78937d8f375a96df1f5a57ea6626f67dda4a3fec384
     plugin_api: 1
     contents:
@@ -1783,7 +1783,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-python-trollsploit/releases/assets/893300781
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-python-trollsploit/releases/download/v1.0.0/python_trollsploit-1.0.0.tar.gz
     sha256: 891ce7ccac00e14b76daf845c66a2b4266a946aaaa94b676445a56a7163818a4
     plugin_api: 1
     contents:
@@ -1801,7 +1801,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-tool-netexec/releases/assets/893583138
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-tool-netexec/releases/download/v1.0.1/tool_netexec-1.0.1.tar.gz
     sha256: 27a9d42d8cf3022708a1ef7de4d50de27b945cf7c7e8cfe75d68632b26db81c0
     plugin_api: 1
     contents:
@@ -1814,7 +1814,7 @@ plugins:
     name: BC Security
   versions:
   - name: 1.0.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-tool-nmap/releases/assets/893582465
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-tool-nmap/releases/download/v1.0.1/tool_nmap-1.0.1.tar.gz
     sha256: c7887c0b510bf49e30d44733d9d5fab69e3c3d9e17232a6c84f7663558d4cf74
     plugin_api: 1
     contents:
@@ -1828,7 +1828,7 @@ plugins:
     link: https://github.com/Simaptic-Labs
   versions:
   - name: 1.8.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-default/releases/assets/893616438
+    tar_url: https://github.com/Simaptic-Labs/simaptic-default/releases/download/v1.8.0/simaptic_default-1.8.0.tar.gz
     sha256: b9b525bcb496da76aaf3b79b7a56383bce7bc93c014d776d805ca8579f754e76
     plugin_api: 1
     dependencies:
@@ -1853,7 +1853,7 @@ plugins:
     - name: csharp-sharpsploit
       version: ==1.0.1
   - name: 1.9.0
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-default/releases/assets/929104405
+    tar_url: https://github.com/Simaptic-Labs/simaptic-default/releases/download/v1.9.0/simaptic_default-1.9.0.tar.gz
     sha256: ae60ebfc78bd7e922985cfd7f4831d23077eaa0fa734ec8e4151a05eb0cd7469
     plugin_api: 1
     dependencies:
@@ -1878,7 +1878,7 @@ plugins:
     - name: csharp-sharpsploit
       version: ==1.0.1
   - name: 1.9.1
-    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-default/releases/assets/948261817
+    tar_url: https://github.com/Simaptic-Labs/simaptic-default/releases/download/v1.9.1/simaptic_default-1.9.1.tar.gz
     sha256: 0adff119d4639811140459405460f4783b749f39a20a9c90cfe99e2d3d58635d
     plugin_api: 1
     dependencies:
