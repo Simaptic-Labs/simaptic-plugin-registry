@@ -1253,6 +1253,32 @@ plugins:
     - powershell_privesc_sweetpotato
     - powershell_privesc_tater
     - powershell_privesc_zerologon
+  - name: 1.0.2
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-privesc/releases/assets/949603593
+    sha256: 9e1db9fbbc42a4d5687ccfac9a61b829411d63b196a99e820523f3469229e3e1
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_privesc_ask
+    - powershell_privesc_bypassuac
+    - powershell_privesc_bypassuac_env
+    - powershell_privesc_bypassuac_eventvwr
+    - powershell_privesc_bypassuac_fodhelper
+    - powershell_privesc_bypassuac_fodhelper_progids
+    - powershell_privesc_bypassuac_sdctlbypass
+    - powershell_privesc_bypassuac_tokenmanipulation
+    - powershell_privesc_bypassuac_wscript
+    - powershell_privesc_getsystem
+    - powershell_privesc_gpp
+    - powershell_privesc_mcafee_sitelist
+    - powershell_privesc_ms16_032
+    - powershell_privesc_ms16_135
+    - powershell_privesc_printdemon
+    - powershell_privesc_printnightmare
+    - powershell_privesc_sweetpotato
+    - powershell_privesc_tater
+    - powershell_privesc_zerologon
 - name: powershell-situational-awareness
   description: PowerShell situational awareness modules
   authors:
