@@ -1172,6 +1172,21 @@ plugins:
     - powershell_privesc_powerup_write_dllhijacker
     - powershell_situational_awareness_host_powerup_allchecks
     - powershell_situational_awareness_host_powerup_find_dllhijack
+  - name: 1.0.3
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-powerup/releases/assets/949599618
+    sha256: edf03949d2e9c735ec1266104b91dc6eb8f6fd8505d1fea2a863b5fe626a9ece
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_privesc_powerup_service_exe_restore
+    - powershell_privesc_powerup_service_exe_stager
+    - powershell_privesc_powerup_service_exe_useradd
+    - powershell_privesc_powerup_service_stager
+    - powershell_privesc_powerup_service_useradd
+    - powershell_privesc_powerup_write_dllhijacker
+    - powershell_situational_awareness_host_powerup_allchecks
+    - powershell_situational_awareness_host_powerup_find_dllhijack
 - name: powershell-powerview
   description: PowerView AD enumeration modules (Will Schroeder)
   authors:
