@@ -477,6 +477,18 @@ plugins:
     modules:
     - bof_lateral_movement_dcom_shellwindows
     - bof_persistence_wmi_event_subscription
+  - name: 1.0.3
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-yaxser/releases/assets/949600698
+    sha256: 77331c7279220286df98f4c4fb79ae8a9bf5b95692d9016a5475ada738dab883
+    plugin_api: 1
+    contents:
+    - modules
+    dependencies:
+    - name: csharp-core
+      version: '>=1.1.0'
+    modules:
+    - bof_lateral_movement_dcom_shellwindows
+    - bof_persistence_wmi_event_subscription
 - name: csharp-ad-recon
   description: C# AD reconnaissance modules
   authors:
