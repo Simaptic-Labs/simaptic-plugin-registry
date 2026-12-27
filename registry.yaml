@@ -246,6 +246,24 @@ plugins:
     - bof_management_poolparty_v6
     - bof_management_poolparty_v7
     - bof_management_poolparty_v8
+  - name: 1.0.2
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-bof-poolparty/releases/assets/949566406
+    sha256: 3e9644456494d08ea7ec6460bab66510e38ca0686011c86c21518a120a868549
+    plugin_api: 1
+    contents:
+    - modules
+    dependencies:
+    - name: csharp-core
+      version: '>=1.1.0'
+    modules:
+    - bof_management_poolparty_v1
+    - bof_management_poolparty_v2
+    - bof_management_poolparty_v3
+    - bof_management_poolparty_v4
+    - bof_management_poolparty_v5
+    - bof_management_poolparty_v6
+    - bof_management_poolparty_v7
+    - bof_management_poolparty_v8
 - name: bof-trustedsec-remote-ops
   description: TrustedSec Remote Operations BOFs
   authors:
