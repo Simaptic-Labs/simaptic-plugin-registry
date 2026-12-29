@@ -689,6 +689,18 @@ plugins:
     - csharp_lateral_movement_sharpsvc
     - csharp_lateral_movement_sqlrecon
     - csharp_lateral_movement_whisker
+  - name: 1.0.1
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-lateral/releases/download/v1.0.1/csharp_lateral-1.0.1.tar.gz
+    sha256: 6de8485618663037142ff05cc36c764250e31e89f91b527b3f3b7c6d4722e366
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - csharp_lateral_movement_sharpmapexec
+    - csharp_lateral_movement_sharpsqlpwn
+    - csharp_lateral_movement_sharpsvc
+    - csharp_lateral_movement_sqlrecon
+    - csharp_lateral_movement_whisker
 - name: csharp-persistence
   description: C# persistence modules
   authors:
