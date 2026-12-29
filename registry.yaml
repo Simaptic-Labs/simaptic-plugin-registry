@@ -872,6 +872,17 @@ plugins:
     - powershell_exploitation_exploit_jboss
     - powershell_exploitation_exploit_jenkins
     - powershell_exploitation_invoke_spoolsample
+  - name: 1.0.3
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-exploitation/releases/assets/949601096
+    sha256: 83163bddb3e9f188de782c31e3319f975b69de3dd849599af053b186d96b86cb
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_exploitation_exploit_eternalblue
+    - powershell_exploitation_exploit_jboss
+    - powershell_exploitation_exploit_jenkins
+    - powershell_exploitation_invoke_spoolsample
 - name: powershell-lateral-movement
   description: PowerShell lateral movement modules
   authors:
