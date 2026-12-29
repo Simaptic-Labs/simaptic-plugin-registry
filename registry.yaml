@@ -497,6 +497,19 @@ plugins:
     - csharp_situational_awareness_sharpfinder
     - csharp_situational_awareness_sharpshares
     - csharp_situational_awareness_trufflesnout
+  - name: 1.0.1
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-ad-recon/releases/download/v1.0.1/csharp_ad_recon-1.0.1.tar.gz
+    sha256: 03d1c96b198a1f1b3172d7074582eb400eedc20cc90eb1b157c62406d9335341
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - csharp_situational_awareness_adcollector
+    - csharp_situational_awareness_edd
+    - csharp_situational_awareness_sharpedrchecker
+    - csharp_situational_awareness_sharpfinder
+    - csharp_situational_awareness_sharpshares
+    - csharp_situational_awareness_trufflesnout
 - name: csharp-ccob
   description: CCob C# modules
   authors:
