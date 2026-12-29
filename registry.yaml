@@ -1088,6 +1088,30 @@ plugins:
     - powershell_credentials_mimikatz_silver_ticket
     - powershell_credentials_mimikatz_terminal_server
     - powershell_credentials_mimikatz_trust_keys
+  - name: 1.0.2
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-mimikatz/releases/assets/949600495
+    sha256: b34c0ce9a70517b8a6abac78c24c0eb24650934ad661bb65d147eaf3f9c594f9
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_credentials_mimikatz_cache
+    - powershell_credentials_mimikatz_certs
+    - powershell_credentials_mimikatz_command
+    - powershell_credentials_mimikatz_dcsync
+    - powershell_credentials_mimikatz_dcsync_hashdump
+    - powershell_credentials_mimikatz_extract_tickets
+    - powershell_credentials_mimikatz_golden_ticket
+    - powershell_credentials_mimikatz_keys
+    - powershell_credentials_mimikatz_logonpasswords
+    - powershell_credentials_mimikatz_lsadump
+    - powershell_credentials_mimikatz_mimitokens
+    - powershell_credentials_mimikatz_pth
+    - powershell_credentials_mimikatz_purge
+    - powershell_credentials_mimikatz_sam
+    - powershell_credentials_mimikatz_silver_ticket
+    - powershell_credentials_mimikatz_terminal_server
+    - powershell_credentials_mimikatz_trust_keys
 - name: powershell-persistence
   description: PowerShell persistence modules
   authors:
