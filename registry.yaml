@@ -635,6 +635,19 @@ plugins:
     - csharp_credentials_sharpdump
     - csharp_situational_awareness_seatbelt
     - csharp_situational_awareness_sharpup
+  - name: 1.0.2
+    tar_url: https://github.com/Simaptic-Labs/simaptic-pack-csharp-ghostpack/releases/download/v1.0.2/csharp_ghostpack-1.0.2.tar.gz
+    sha256: 09ee216e0ba9f1d831e5dd5aee023428094d3d34d68350812bec46a605fd6051
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - csharp_credentials_certify
+    - csharp_credentials_rubeus
+    - csharp_credentials_sharpdpapi
+    - csharp_credentials_sharpdump
+    - csharp_situational_awareness_seatbelt
+    - csharp_situational_awareness_sharpup
 - name: csharp-lateral
   description: C# lateral movement modules
   authors:
