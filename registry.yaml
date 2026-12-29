@@ -889,6 +889,18 @@ plugins:
     - powershell_exfiltration_invoke_exfil_protocol
     - powershell_exfiltration_invoke_exfildatatogithub
     - powershell_exfiltration_psransom
+  - name: 1.0.2
+    tar_url: https://api.github.com/repos/Simaptic-Labs/simaptic-pack-powershell-exfiltration/releases/assets/949594921
+    sha256: 75cbd39f1ee592a8b05840e35df16217e2d9e77ead828e0224e60122dec8b7af
+    plugin_api: 1
+    contents:
+    - modules
+    modules:
+    - powershell_exfiltration_egresscheck
+    - powershell_exfiltration_exfil_dropbox
+    - powershell_exfiltration_invoke_exfil_protocol
+    - powershell_exfiltration_invoke_exfildatatogithub
+    - powershell_exfiltration_psransom
 - name: powershell-exploitation
   description: PowerShell exploitation modules
   authors:
